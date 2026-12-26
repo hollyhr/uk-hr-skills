@@ -1,0 +1,136 @@
+{
+ "about": "GOV.UK's Statutory Sick Pay tables and examples. Contains public sector information licensed under the Open Government Licence v3.0.",
+ "read_on": "2026-12-26",
+ "tables_say": "Working days in the week, then days sick, then the amount to pay.",
+ "tables": {
+  "2025-to-2026": {
+   "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026",
+   "day": "2025-12-01",
+   "weekly": "118.75",
+   "amounts": {
+    "7": {
+     "1": "16.97",
+     "2": "33.93",
+     "3": "50.90",
+     "4": "67.86",
+     "5": "84.83",
+     "6": "101.79",
+     "7": "118.75"
+    },
+    "6": {
+     "1": "19.80",
+     "2": "39.59",
+     "3": "59.38",
+     "4": "79.17",
+     "5": "98.96",
+     "6": "118.75"
+    },
+    "5": {
+     "1": "23.75",
+     "2": "47.50",
+     "3": "71.25",
+     "4": "95",
+     "5": "118.75"
+    },
+    "4": {
+     "1": "29.69",
+     "2": "59.38",
+     "3": "89.07",
+     "4": "118.75"
+    },
+    "3": {
+     "1": "39.59",
+     "2": "79.17",
+     "3": "118.75"
+    },
+    "2": {
+     "1": "59.38",
+     "2": "118.75"
+    },
+    "1": {
+     "1": "118.75"
+    }
+   }
+  },
+  "2026-to-2027": {
+   "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+   "day": "2026-06-01",
+   "weekly": "123.25",
+   "amounts": {
+    "7": {
+     "1": "17.61",
+     "2": "35.22",
+     "3": "52.83",
+     "4": "70.43",
+     "5": "88.04",
+     "6": "105.65",
+     "7": "123.25"
+    },
+    "6": {
+     "1": "20.55",
+     "2": "41.09",
+     "3": "61.63",
+     "4": "82.17",
+     "5": "102.71",
+     "6": "123.25"
+    },
+    "5": {
+     "1": "24.65",
+     "2": "49.30",
+     "3": "73.95",
+     "4": "98.60",
+     "5": "123.25"
+    },
+    "4": {
+     "1": "30.82",
+     "2": "61.63",
+     "3": "92.44",
+     "4": "123.25"
+    },
+    "3": {
+     "1": "41.09",
+     "2": "82.17",
+     "3": "123.25"
+    },
+    "2": {
+     "1": "61.63",
+     "2": "123.25"
+    },
+    "1": {
+     "1": "123.25"
+    }
+   }
+  }
+ },
+ "examples": [
+  {
+   "source": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+   "earnings": "185",
+   "works": 5,
+   "sick": 3,
+   "pay": "73.95"
+  },
+  {
+   "source": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+   "earnings": "185",
+   "works": 6,
+   "sick": 4,
+   "pay": "82.16",
+   "note": "This page rounds the daily rate first. GOV.UK's own table and calculator say £82.17, and so do we."
+  },
+  {
+   "source": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+   "earnings": "145",
+   "works": 4,
+   "sick": 2,
+   "pay": "58.00"
+  },
+  {
+   "source": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+   "earnings": "145",
+   "works": 5,
+   "sick": 3,
+   "pay": "69.60"
+  }
+ ]
+}

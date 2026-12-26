@@ -1,0 +1,1 @@
+For regular hours, GOV.UK's calculator rounds up to one decimal place and this script to two, so GOV.UK can show slightly more. Neither rounds down. For someone starting part-way through a leave year, both go up to the next half day. For irregular hours and part-year work, both go to the nearest whole hour for each pay period: under half an hour rounds down, as the law says.

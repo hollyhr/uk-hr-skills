@@ -1,0 +1,207 @@
+{
+  "about": "What an employer in England, Scotland or Wales has to do for a first employee, and where it says so. Dates are worked out in first_employee.py.",
+  "rules": {
+    "employee-check": {
+      "says": "Check they really are an employee. The steps are different for contractors, freelancers and agency workers.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Get ready to employ someone for the first time",
+      "source": "https://www.gov.uk/get-ready-to-employ-someone",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "right-to-work": {
+      "says": "Check their right to work in the UK, keep a dated copy, and do the same check for everyone. Keep the copy until 2 years after they leave.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Checking a job applicant's right to work",
+      "source": "https://www.gov.uk/check-job-applicant-right-to-work",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "criminal-record": {
+      "says": "Only if the job needs it, such as care work or work with children: get a criminal record check. Scotland has its own scheme.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Check someone's criminal record",
+      "source": "https://www.gov.uk/dbs-check-applicant-criminal-record",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "register": {
+      "says": "Register as an employer with HMRC. Your PAYE reference comes by letter, so don't leave it to the last week. You can't register more than 2 months before the first payday.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Register as an employer",
+      "source": "https://www.gov.uk/register-employer",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "register-if": {
+      "says": "You must register if any of these is true in this tax year: they're paid £96 or more a week, get expenses or company benefits, get a pension, have had another job, or have had Jobseeker's Allowance, Employment and Support Allowance or Incapacity Benefit. If none is, you don't have to register or report their pay to HMRC, but you still have to keep payroll records.",
+      "in_force_from": "2026-04-06",
+      "in_force_to": "2027-04-05",
+      "where": "Great Britain",
+      "source_title": "PAYE and payroll for employers",
+      "source": "https://www.gov.uk/paye-for-employers",
+      "read_on": "2026-12-26",
+      "use_until": "2027-04-05"
+    },
+    "insurance": {
+      "says": "Have employers' liability insurance in place, for at least £5 million, from an authorised insurer, and show the certificate where staff can see it. You may not need it if you only employ close family, but a limited company needs it even then (https://www.hse.gov.uk/pubns/hse40.pdf).",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Employers' liability insurance",
+      "source": "https://www.gov.uk/employers-liability-insurance",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "safety": {
+      "says": "Have a health and safety policy and look at the risks in the job. With 5 or more employees the policy must be in writing.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Health and safety basics for your business",
+      "source": "https://www.hse.gov.uk/simple-health-safety/policy/index.htm",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "poster": {
+      "says": "Put up the health and safety law poster, or give them the leaflet.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Display the health and safety law poster",
+      "source": "https://www.hse.gov.uk/simple-health-safety/display.htm",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "data-fee": {
+      "says": "Check whether you need to pay the data protection fee. Most organisations that hold personal details do, unless they're exempt.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Data protection fee",
+      "source": "https://ico.org.uk/for-organisations/data-protection-fee/",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "statement": {
+      "says": "Give them their written statement: pay, hours, days, place, holiday, probation, any training they must do, and the rest. Give them the sick pay, other paid leave and notice details the same day.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Written statement of employment particulars",
+      "source": "https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "union-statement": {
+      "says": "Give them the government's statement about the right to join a trade union, with their written statement. Use its wording, and only add the details it asks for, such as a union you recognise. After that, every worker must get it, or a reminder of where it is, by 5 April each year. Someone new doesn't need it again in the same year, unless the details of a union you recognise, or one with an access agreement, change. Then tell every worker within 1 month.",
+      "in_force_from": "2027-01-01",
+      "where": "Great Britain",
+      "source_title": "Duty to inform workers of their right to join a trade union",
+      "source": "https://www.acas.org.uk/duty-to-inform-workers-of-their-right-to-join-a-trade-union",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "holiday-records": {
+      "says": "Start keeping holiday and holiday pay records, and keep them for 6 years.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Keeping records of holiday and holiday pay",
+      "source": "https://www.acas.org.uk/checking-holiday-entitlement/keeping-records",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "starter-details": {
+      "says": "Get their P45, or a filled-in starter checklist, and put them on your payroll software.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Tell HMRC about a new employee",
+      "source": "https://www.gov.uk/new-employee",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "tell-hmrc": {
+      "says": "Tell HMRC about them and their pay: send a Full Payment Submission from your payroll software on or before payday. Already registered, and paid nobody in a tax month (6th to 5th)? Send an Employer Payment Summary by the 19th after it instead (https://www.gov.uk/running-payroll/reporting-to-hmrc-eps).",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Reporting to HMRC: FPS",
+      "source": "https://www.gov.uk/running-payroll/reporting-to-hmrc",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "payslip": {
+      "says": "Give them a payslip on or before payday.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Payslips",
+      "source": "https://www.gov.uk/payslips",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "pay-hmrc": {
+      "says": "Pay HMRC the tax and National Insurance for that payday. This is the last day if you pay monthly and online. Bacs usually takes 3 working days, and CHAPS only works on working days, so start sooner.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Pay employers' PAYE",
+      "source": "https://www.gov.uk/pay-paye-tax",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "pension-start": {
+      "says": "Your workplace pension duties begin the day your first employee starts, even if you think nobody has to be put in a pension. Work out who must be.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Automatic enrolment: employing staff for the first time",
+      "source": "https://www.thepensionsregulator.gov.uk/en/employers/new-employers",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "pension-who": [
+      {
+        "says": "You must put them in a pension if they're from 22 to State Pension age and earn £10,000 a year or more. You can put that off for up to 3 months if you tell them in writing, but they can ask to join sooner. If they're younger or earn less you usually don't have to put them in one, but your duties still start.",
+        "in_force_from": "2026-04-06",
+        "in_force_to": "2027-04-05",
+        "where": "Great Britain",
+        "source_title": "Workplace pensions: joining a workplace pension",
+        "source": "https://www.gov.uk/workplace-pensions/joining-a-workplace-pension",
+        "read_on": "2026-12-26",
+        "use_until": "2027-04-05"
+      }
+    ],
+    "pension-letter": {
+      "says": "Write to them about the workplace pension and how it applies to them. This is needed even if they don't have to be put in one.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Write to your staff",
+      "source": "https://www.thepensionsregulator.gov.uk/en/employers/new-employers/im-an-employer-who-has-to-provide-a-pension/write-to-your-staff",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "pension-declare": {
+      "says": "Tell The Pensions Regulator what you've done: the declaration of compliance. You need the letter code they send you.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Declare your compliance",
+      "source": "https://www.thepensionsregulator.gov.uk/en/employers/new-employers/im-an-employer-who-has-to-provide-a-pension/declare-your-compliance",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "wider-statement": {
+      "says": "Give them the rest of the written statement: pension, collective agreements, any optional training you offer, and disciplinary and grievance procedures.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Written statement of employment particulars",
+      "source": "https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "payroll-records": {
+      "says": "Keep payroll records for 3 years from the end of the tax year they're about.",
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "PAYE and payroll for employers: keeping records",
+      "source": "https://www.gov.uk/paye-for-employers/keeping-records",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    }
+  }
+}

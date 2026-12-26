@@ -1,0 +1,6 @@
+Ref,Contract,Hours a week,Days a week,Hours worked,Entitlement (hours),Taken (hours),Remaining (hours)
+S1,Fixed hours,37.5,5,,210,60,150
+S2,Fixed hours,20,4,680,82.1,20,62.1
+S3,Zero hours,,,600,72,16,56
+S4,Zero hours,,,410,41,8,33
+S5,Fixed hours,16,2,,89.6,24,65.6

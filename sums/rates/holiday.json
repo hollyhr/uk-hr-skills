@@ -1,0 +1,89 @@
+{
+  "about": "Dated UK employment rules used by the sums in this folder. Each one names its official page, the day it was read, and the last day it may be used before someone reads the page again.",
+  "rules": {
+    "holiday-weeks": {
+      "says": "Almost all workers get at least 5.6 weeks' paid holiday a year, limited to 28 days.",
+      "weeks": "5.6",
+      "cap_days": "28",
+      "in_force_from": "2009-04-01",
+      "where": "Great Britain",
+      "source_title": "Holiday entitlement",
+      "source": "https://www.gov.uk/holiday-entitlement-rights",
+      "read_on": "2026-12-25",
+      "use_until": "2028-04-30"
+    },
+    "holiday-hours": {
+      "says": "Holiday in hours is the holiday in days times the average working day. Shifts work the same way, using the average number of shifts a week.",
+      "in_force_from": "2009-04-01",
+      "where": "Great Britain",
+      "source_title": "How to calculate holiday entitlement for workers on different types of contract",
+      "source": "https://www.gov.uk/government/publications/calculating-holiday-entitlement-for-workers/how-to-calculate-holiday-entitlement-for-workers-on-different-types-of-contract",
+      "read_on": "2026-12-25",
+      "use_until": "2028-04-30"
+    },
+    "holiday-starter": {
+      "says": "In the first year of a job, one-twelfth of the year's holiday is added on the first day of each month in the job. Part days round up to the next half or whole day.",
+      "in_force_from": "2009-04-01",
+      "where": "Great Britain",
+      "source_title": "How to calculate holiday entitlement: starting part-way through a leave year (section 3)",
+      "source": "https://www.gov.uk/government/publications/calculating-holiday-entitlement-for-workers/how-to-calculate-holiday-entitlement-for-workers-on-different-types-of-contract",
+      "read_on": "2026-12-25",
+      "use_until": "2028-04-30"
+    },
+    "holiday-leaver": {
+      "says": "Someone who leaves is owed the share of the year's holiday that matches the calendar days they were employed in the leave year. Untaken statutory holiday must be paid.",
+      "in_force_from": "2009-04-01",
+      "where": "Great Britain",
+      "source_title": "How to calculate holiday entitlement: leaving part-way through a leave year (section 4)",
+      "source": "https://www.gov.uk/government/publications/calculating-holiday-entitlement-for-workers/how-to-calculate-holiday-entitlement-for-workers-on-different-types-of-contract",
+      "read_on": "2026-12-25",
+      "use_until": "2028-04-30"
+    },
+    "holiday-overtaken": {
+      "says": "If someone has taken more holiday than they earned, money can only be taken from their final pay if that was agreed beforehand in writing.",
+      "in_force_from": "2009-04-01",
+      "where": "Great Britain",
+      "source_title": "Taking holiday before leaving a job",
+      "source": "https://www.gov.uk/holiday-entitlement-rights/taking-holiday-before-leaving-a-job",
+      "read_on": "2026-12-25",
+      "use_until": "2028-04-30"
+    },
+    "holiday-irregular": {
+      "says": "People with irregular hours, or who work only part of the year, earn 12.07% of the hours worked in each pay period, rounded to the nearest whole hour (half an hour rounds up). It starts with leave years beginning on or after 1 April 2024.",
+      "percent": "12.07",
+      "in_force_from": "2024-04-01",
+      "where": "Great Britain",
+      "source_title": "Holiday pay and entitlement reforms from 1 January 2024",
+      "source": "https://www.gov.uk/government/publications/simplifying-holiday-entitlement-and-holiday-pay-calculations/holiday-pay-and-entitlement-reforms-from-1-january-2024",
+      "read_on": "2026-12-25",
+      "use_until": "2028-04-30"
+    },
+    "part-time-equal": {
+      "says": "Part-time workers must not be treated less favourably than equivalent full-timers just because they are part-time. That includes holiday, given in proportion.",
+      "in_force_from": "2009-04-01",
+      "where": "Great Britain",
+      "source_title": "Part-time workers' rights",
+      "source": "https://www.gov.uk/part-time-worker-rights",
+      "read_on": "2026-12-25",
+      "use_until": "2028-04-30"
+    },
+    "bank-holiday-notice": {
+      "says": "An employer that's shut on a bank holiday can count it as holiday if it falls on a day someone usually works, and the contract says so or they're given notice: at least twice as many days as the holiday.",
+      "in_force_from": "2009-04-01",
+      "where": "Great Britain",
+      "source_title": "Bank holidays and Christmas",
+      "source": "https://www.acas.org.uk/checking-holiday-entitlement/bank-holidays-and-christmas",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "notice-paid": {
+      "says": "When someone is paid instead of working their notice, the contract ends straight away.",
+      "in_force_from": "2009-04-01",
+      "where": "Great Britain",
+      "source_title": "When an employee is not required to work their notice",
+      "source": "https://www.acas.org.uk/notice-periods/when-an-employee-is-not-required-to-work-their-notice",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    }
+  }
+}

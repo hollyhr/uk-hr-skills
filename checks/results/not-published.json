@@ -1,0 +1,55 @@
+{
+  "why": "Two replies mentioned a connected app that couldn't sign in, and three had put their answer in an online page. Those skills were asked again with connected apps switched off. Two more skills were asked again too, to be safe. Only the new replies count above. We haven't published the first replies, because some of them name the app or link to those pages. These were their scores. Codex's replies for the other three skills were asked before we switched connected apps off. None of them shows any sign of one, so they stand.",
+  "rounds": [
+    {
+      "skill": "uk-holiday-entitlement",
+      "model": "gpt-6.3-astra",
+      "asked_on": "2026-12-26",
+      "passed": 12,
+      "replies": 12,
+      "earlier": true
+    },
+    {
+      "skill": "uk-holiday-entitlement",
+      "model": "gpt-6.3-astra",
+      "asked_on": "2026-12-26",
+      "passed": 22,
+      "replies": 22
+    },
+    {
+      "skill": "uk-first-employee-checklist",
+      "model": "gpt-6.3-astra",
+      "asked_on": "2026-12-26",
+      "passed": 23,
+      "replies": 23
+    },
+    {
+      "skill": "uk-hr-policy-check",
+      "model": "gpt-6.3-astra",
+      "asked_on": "2026-12-26",
+      "passed": 17,
+      "replies": 18
+    },
+    {
+      "skill": "uk-one-to-one-prep",
+      "model": "gpt-6.3-astra",
+      "asked_on": "2026-12-26",
+      "passed": 15,
+      "replies": 15
+    },
+    {
+      "skill": "hollyhr-decisions-today",
+      "model": "gpt-6.3-astra",
+      "asked_on": "2026-12-26",
+      "passed": 20,
+      "replies": 20
+    },
+    {
+      "skill": "hollyhr-month-end-payroll",
+      "model": "gpt-6.3-astra",
+      "asked_on": "2026-12-26",
+      "passed": 8,
+      "replies": 10
+    }
+  ]
+}

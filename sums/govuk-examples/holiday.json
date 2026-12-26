@@ -1,0 +1,38 @@
+{
+  "credit": "Contains public sector information licensed under the Open Government Licence v3.0. The names, facts and answers are GOV.UK's worked examples, put into a form a test can read.",
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "read_on": "2026-12-25",
+  "pages": {
+    "contracts": "https://www.gov.uk/government/publications/calculating-holiday-entitlement-for-workers/how-to-calculate-holiday-entitlement-for-workers-on-different-types-of-contract",
+    "reforms": "https://www.gov.uk/government/publications/simplifying-holiday-entitlement-and-holiday-pay-calculations/holiday-pay-and-entitlement-reforms-from-1-january-2024",
+    "entitlement": "https://www.gov.uk/holiday-entitlement-rights",
+    "accrual": "https://www.gov.uk/holiday-entitlement-rights/calculate-leave-entitlement"
+  },
+  "examples": [
+    {"page": "entitlement", "who": "3 days a week", "facts": {"started": "before", "days_per_week": "3"}, "gives": {"amount": 16.8}},
+    {"page": "contracts", "who": "Example 1, Andrew", "facts": {"started": "before", "days_per_week": "4"}, "gives": {"amount": 22.4}},
+    {"page": "contracts", "who": "Example 2, Beckie", "facts": {"started": "before", "days_per_week": "6"}, "gives": {"amount": 28}},
+    {"page": "contracts", "who": "Example 3, Irene", "facts": {"started": "before", "days_per_week": "4", "hours_per_week": "30"}, "gives": {"hours": 168}},
+    {"page": "contracts", "who": "Example 4, Wanda", "facts": {"started": "before", "shifts": "4", "every": "9"}, "gives": {"amount": 17.5}},
+    {"page": "contracts", "who": "Example 5, Pat", "facts": {"leave_year_start": "2019-01-01", "started": "2019-07-01", "days_per_week": "5"}, "gives": {"amount": 14}},
+    {"page": "contracts", "who": "Example 6, Charlie", "facts": {"leave_year_start": "2019-04-01", "started": "2019-09-02", "days_per_week": "5"}, "gives": {"amount": 16.5, "months": 7}},
+    {"page": "contracts", "who": "Example 7, Denise", "facts": {"leave_year_start": "2019-01-01", "started": "2019-02-18", "days_per_week": "4"}, "gives": {"amount": 21, "months": 11}},
+    {"page": "contracts", "who": "Example 8, Kirsty", "facts": {"leave_year_start": "2019-01-01", "started": "2019-08-19", "days_per_week": "5", "hours_per_week": "35"}, "gives": {"amount": 12, "hours": 84}},
+    {"page": "contracts", "who": "Example 9, Quentin", "facts": null, "skipped": "Irregular hours in a leave year before April 2024. This sum refuses older years for irregular hours."},
+    {"page": "contracts", "who": "Example 10, Yolanda", "facts": {"leave_year_start": "2019-01-01", "started": "2019-08-13", "shifts": "5", "every": "8"}, "gives": {"amount": 10.5}},
+    {"page": "contracts", "who": "Example 11, Edward", "facts": {"leave_year_start": "2019-07-01", "started": "before", "leaving_date": "2019-11-16", "days_per_week": "6", "taken_days": "0"}, "gives": {"amount": 10.7, "days_employed": 139, "days_in_year": 366}},
+    {"page": "contracts", "who": "Example 12, Mary", "facts": {"leave_year_start": "2019-04-01", "started": "before", "leaving_date": "2019-07-25", "days_per_week": "4", "hours_per_week": "45", "taken_hours": "0"}, "gives": {"amount": 79.9, "days_employed": 116, "days_in_year": 366}},
+    {"page": "contracts", "who": "Example 13", "facts": null, "skipped": "Irregular hours in a leave year before April 2024. This sum refuses older years for irregular hours."},
+    {"page": "contracts", "who": "Example 14, Abigail", "facts": {"leave_year_start": "2019-04-01", "started": "before", "leaving_date": "2019-08-05", "shifts": "7", "every": "10", "taken_days": "0"}, "gives": {"amount": 9.6, "days_employed": 127}},
+    {"page": "contracts", "who": "Example 15, Gen", "facts": {"leave_year_start": "2019-01-01", "started": "2019-06-03", "leaving_date": "2019-08-09", "days_per_week": "5", "taken_days": "0"}, "gives": {"amount": 5.22, "days_employed": 68}},
+    {"page": "contracts", "who": "Example 16, Heather", "facts": {"leave_year_start": "2019-07-15", "started": "2019-07-15", "leaving_date": "2020-01-17", "days_per_week": "4.5", "taken_days": "0"}, "gives": {"amount": 12.9, "days_employed": 187}},
+    {"page": "contracts", "who": "Example 17, Olivia", "facts": {"leave_year_start": "2019-04-01", "started": "2019-07-01", "leaving_date": "2020-02-06", "days_per_week": "5.5", "hours_per_week": "27.5", "taken_hours": "0"}, "gives": {"amount": 84.6, "days_employed": 221}},
+    {"page": "contracts", "who": "Example 18, Usman", "facts": null, "skipped": "Irregular hours in a leave year before April 2024. This sum refuses older years for irregular hours."},
+    {"page": "contracts", "who": "Example 19, Christine", "facts": {"leave_year_start": "2019-10-03", "started": "2019-10-03", "leaving_date": "2020-02-27", "shifts": "3", "every": "5", "taken_days": "0"}, "gives": {"amount": 9.6, "days_employed": 148}},
+    {"page": "reforms", "who": "Section 4, Edward in 2024", "facts": {"leave_year_start": "2024-07-01", "started": "before", "leaving_date": "2024-11-16", "days_per_week": "6", "taken_days": "0"}, "gives": {"amount": 10.7, "days_employed": 139, "days_in_year": 365}},
+    {"page": "reforms", "who": "Table 2, Mary in 2024", "facts": {"leave_year_start": "2024-04-01", "started": "before", "leaving_date": "2024-07-25", "days_per_week": "4", "hours_per_week": "45", "taken_hours": "0"}, "gives": {"amount": 80, "days_employed": 116, "days_in_year": 365}, "within": 0.1},
+    {"page": "reforms", "who": "Section 3.1, Jill, 68 hours in June", "contract": "irregular", "facts": {"leave_year_start": "2024-04-01", "hours_worked": "68"}, "gives": {"amount": 8}},
+    {"page": "accrual", "who": "30 hours in a weekly pay period", "contract": "irregular", "facts": {"leave_year_start": "2026-04-01", "hours_worked": "30"}, "gives": {"amount": 4}},
+    {"page": "reforms", "who": "Section 3.1, a contract with 6 weeks", "contract": "part-year", "facts": {"leave_year_start": "2024-04-01", "hours_worked": "100", "contract_weeks": "6"}, "gives": {"percent": 13.04}}
+  ]
+}

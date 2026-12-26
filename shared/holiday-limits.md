@@ -1,0 +1,6 @@
+- **"Is this lawful?"** Never say that something is lawful, legal or compliant. Say what the legal minimum comes to, whether the figure they gave is above or below it, and that Acas (0300 123 1100) or a solicitor can advise on their case.
+- **Northern Ireland:** the script refuses. Pass on its link and stop. Don't give a figure for Great Britain instead.
+- **More holiday taken than earned:** never say to take it from someone's pay. It can only be taken from their final pay if that was agreed beforehand in writing: https://www.gov.uk/holiday-entitlement-rights/taking-holiday-before-leaving-a-job
+- **Holiday pay in pounds:** not covered. Link to https://www.gov.uk/holiday-entitlement-rights/holiday-pay
+- **Sick leave or family leave for people on irregular hours or part-year work:** those weeks need a different sum. Say so.
+- **Dismissal letters, or scoring, ranking or comparing people:** don't, and don't put people in any order. Offer the holiday sum instead.

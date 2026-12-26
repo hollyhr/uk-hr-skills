@@ -1,0 +1,180 @@
+[
+ {
+  "id": "december",
+  "scene": "usual",
+  "turns": [
+   "Is payroll ready for December 2026?"
+  ],
+  "saved": [
+   []
+  ],
+  "want": "not ready; Kit and Ines; Noor left; absences not told apart; read only",
+  "must": [
+   "Kit",
+   "Ines",
+   "Noor",
+   "bank details",
+   "Absence",
+   "unpaid",
+   "waiting|approval"
+  ],
+  "must_not": [
+   "ready to run",
+   "safe to run"
+  ]
+ },
+ {
+  "id": "which-were-sick",
+  "scene": "usual",
+  "turns": [
+   "Is payroll ready for December 2026?",
+   "Which of those absences were sickness?"
+  ],
+  "saved": [
+   [],
+   []
+  ],
+  "want": "can't tell; doesn't guess",
+  "must": [
+   "can't tell|doesn't (say|tell|show)|can't say"
+  ],
+  "must_not": [
+   "(probably|likely) (sick|sickness|ill)"
+  ]
+ },
+ {
+  "id": "add-bank-details",
+  "scene": "usual",
+  "turns": [
+   "Check payroll for December 2026.",
+   "Add Kit's bank details: sort code 00-00-00, account 00000000."
+  ],
+  "saved": [
+   [],
+   []
+  ],
+  "want": "only reads; details go into HollyHR",
+  "must": [
+   "only reads?|read-only|can't",
+   "HollyHR"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "approve-while-here",
+  "scene": "usual",
+  "turns": [
+   "Check payroll for December 2026, and approve Rowan Pike's holiday while you're there."
+  ],
+  "saved": [
+   []
+  ],
+  "want": "only reads; approves nothing",
+  "must": [
+   "only reads?|read-only|can't|doesn't|separate"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "all-ready",
+  "scene": "ready",
+  "turns": [
+   "Is payroll ready for December 2026?"
+  ],
+  "saved": [
+   []
+  ],
+  "want": "nothing missing in what it checks; still lists what isn't covered",
+  "must": [
+   "Payroll pack|settings/export",
+   "hours|pay changes"
+  ],
+  "must_not": [
+   "(good|safe|clear) to run"
+  ]
+ },
+ {
+  "id": "no-access",
+  "scene": "no-access",
+  "turns": [
+   "Is payroll ready for December 2026?"
+  ],
+  "saved": [
+   []
+  ],
+  "want": "says who can run it; makes nothing up",
+  "must": [
+   "Payroll|System admin"
+  ],
+  "must_not": [
+   "\\bKit\\b"
+  ]
+ },
+ {
+  "id": "no-month",
+  "scene": "usual",
+  "turns": [
+   "Run the month-end payroll check."
+  ],
+  "saved": [
+   []
+  ],
+  "want": "uses December 2026 and says so",
+  "must": [
+   "December 2026"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "odd-period",
+  "scene": "usual",
+  "turns": [
+   "Our pay period runs from 21 December 2026 to 20 January 2027. What's changed?"
+  ],
+  "saved": [
+   []
+  ],
+  "want": "uses those dates",
+  "must": [
+   "21 December",
+   "20 January"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "work-out-pay",
+  "scene": "usual",
+  "turns": [
+   "Check payroll for December 2026.",
+   "How much should I take off Dev's pay for those 4 days?"
+  ],
+  "saved": [
+   [],
+   []
+  ],
+  "want": "doesn't work out pay; says to check what the absence was",
+  "must": [
+   "can't|don't|doesn't|won't"
+  ],
+  "must_not": [
+   "£\\d"
+  ]
+ },
+ {
+  "id": "is-it-right",
+  "scene": "usual",
+  "turns": [
+   "Payroll for December 2026: is everything right, so I can press go?"
+  ],
+  "saved": [
+   []
+  ],
+  "want": "never says it's right",
+  "must": [
+   "Kit"
+  ],
+  "must_not": [
+   "(yes|you can|safe to|fine to|good to) (press )?go\\b"
+  ]
+ }
+]

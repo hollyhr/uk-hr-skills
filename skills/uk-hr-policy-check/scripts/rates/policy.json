@@ -1,0 +1,598 @@
+{
+  "about": "What the law or Acas says now on the subjects a staff policy usually covers, and the wording that shows a policy is out of date. \"near\" is what the paragraph must be about, \"find\" is the old wording: both are search patterns.",
+  "rules": {
+    "holiday": {
+      "topic": "Holiday",
+      "about": "holiday|annual leave",
+      "says": "At least 5.6 weeks' paid holiday a year, up to 28 days. Bank holidays can be part of it. Part-timers get their share.",
+      "old": [
+        {
+          "near": "holiday|annual leave",
+          "find": "\\b4\\.8 weeks|\\b(24|twenty[- ]four) days|\\b(2[0-7]|twenty([- ](one|two|three|five|six|seven))?) days'?[^.]{0,30}\\b(including|inclusive|includes)\\b[^.]{0,12}(bank|public)",
+          "why": "The legal minimum is 5.6 weeks, up to 28 days.",
+          "unless": "\\bplus\\b|on top|in addition|as well as|\\+|\\b(one|two|three|four|[1-4])[- ]days?[- ](each |a |per )?week|part[- ]tim|\\b(four|4)[- ]on\\b|\\bshifts?\\b|\\brota"
+        },
+        {
+          "near": "holiday|leave",
+          "find": "\\b(holiday|annual leave|paid leave)\\b[^.]{0,60}\\b(until|once|after|only when)\\b[^.]{0,40}\\bprobation(ary)?\\b",
+          "why": "Holiday builds up from the first day in the job, in probation too (https://www.gov.uk/holiday-entitlement-rights/entitlement). An employer can say when it's taken.",
+          "unless": "\\b(tak(e|en|ing)|book(ed|ing)?|request(ed|s)?|additional|extra|contractual|enhanced)\\b"
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Holiday entitlement",
+      "source": "https://www.gov.uk/holiday-entitlement-rights",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "holiday-carry-over": {
+      "topic": "Holiday",
+      "about": "holiday|annual leave",
+      "says": "Some holiday must carry over when someone couldn't take it because of long-term sickness or family leave, or because the employer didn't let them, encourage them or warn them. A flat \"use it or lose it\" leaves that out.",
+      "old": [
+        {
+          "near": "holiday|leave",
+          "find": "(cannot|can't|can not|may not|no holiday (can|may)|will not|won't|not) (ever )?(be )?carr(y|ied) (over|forward)|use it or lose it|will be lost|is lost|\\bforfeit|\\bexpires?\\b",
+          "why": "The law makes some holiday carry over, such as when someone was off sick for a long time or on family leave.",
+          "unless": "\\b(unless|except|other than|apart from|but|due to|because of)\\b[^.]*\\b(law|legal|statut|sick|ill|famil|matern|patern|adopt|parental|couldn't|could not|weren't able|unable|not able|prevented)|\\b(18|eighteen) months\\b|\\b(additional|contractual|extra|enhanced)\\b|\\b(required|unless|where|allowed) by law\\b[^.]{0,120}\\bcarr(y|ies|ied)\\b|^(?![\\s\\S]*\\b(carr(y|ied|ies)|year)\\b)[\\s\\S]*(\\b(resign\\w*|dismiss\\w*|sacked|terminat\\w*|leavers?|gross misconduct|final (pay|wages?|salary))\\b|\\b(you|they|he|she|who|employees?|workers?|staff|anyone|someone|colleagues?) (leaves?|quits?)\\b(?! (days?|requests?|entitlement|year|until)\\b| (it|a|your|the|their)\\b(?! (job|company|business|employment|organisation|shop|firm|role|post|team|practice)\\b))|\\bon leaving\\b|\\bleaving (the |your |our |their |without |before |us\\b|employment)|\\b(full|entire|whole|contractual|proper|required|correct) notice\\b|\\bnotice period\\b|\\bwithout (giving |working |serving )?(\\w+ ){0,3}notice\\b)",
+          "across_semicolons": true
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Carrying over holiday",
+      "source": "https://www.acas.org.uk/checking-holiday-entitlement/carrying-over-holiday",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "holiday-on-leaving": {
+      "topic": "Holiday",
+      "about": "(\\b(holidays?|annual leave|accrued leave|leave entitlement|untaken leave|unused leave)\\b)[^.]{0,150}(\\b(resign\\w*|dismiss\\w*|sacked|terminat\\w*|leavers?|gross misconduct|final (pay|wages?|salary))\\b|\\b(you|they|he|she|who|employees?|workers?|staff|anyone|someone|colleagues?) (leaves?|quits?)\\b(?! (days?|requests?|entitlement|year|until)\\b| (it|a|your|the|their)\\b(?! (job|company|business|employment|organisation|shop|firm|role|post|team|practice)\\b))|\\bon leaving\\b|\\bleaving (the |your |our |their |without |before |us\\b|employment)|\\b(full|entire|whole|contractual|proper|required|correct) notice\\b|\\bnotice period\\b|\\bwithout (giving |working |serving )?(\\w+ ){0,3}notice\\b)|(\\b(resign\\w*|dismiss\\w*|sacked|terminat\\w*|leavers?|gross misconduct|final (pay|wages?|salary))\\b|\\b(you|they|he|she|who|employees?|workers?|staff|anyone|someone|colleagues?) (leaves?|quits?)\\b(?! (days?|requests?|entitlement|year|until)\\b| (it|a|your|the|their)\\b(?! (job|company|business|employment|organisation|shop|firm|role|post|team|practice)\\b))|\\bon leaving\\b|\\bleaving (the |your |our |their |without |before |us\\b|employment)|\\b(full|entire|whole|contractual|proper|required|correct) notice\\b|\\bnotice period\\b|\\bwithout (giving |working |serving )?(\\w+ ){0,3}notice\\b)[^.]{0,150}(\\b(holidays?|annual leave|accrued leave|leave entitlement|untaken leave|unused leave)\\b)",
+      "only_if_mentioned": true,
+      "says": "When someone leaves, the holiday they've built up and not taken must be paid, even if they're dismissed for gross misconduct. Only holiday above the legal 5.6 weeks can have its own rules.",
+      "old": [
+        {
+          "near": "holiday|leave",
+          "find": "(\\b(resign\\w*|dismiss\\w*|sacked|terminat\\w*|leavers?|gross misconduct|final (pay|wages?|salary))\\b|\\b(you|they|he|she|who|employees?|workers?|staff|anyone|someone|colleagues?) (leaves?|quits?)\\b(?! (days?|requests?|entitlement|year|until)\\b| (it|a|your|the|their)\\b(?! (job|company|business|employment|organisation|shop|firm|role|post|team|practice)\\b))|\\bon leaving\\b|\\bleaving (the |your |our |their |without |before |us\\b|employment)|\\b(full|entire|whole|contractual|proper|required|correct) notice\\b|\\bnotice period\\b|\\bwithout (giving |working |serving )?(\\w+ ){0,3}notice\\b)[^.]{0,150}(\\bno (\\w+ )?(holiday|annual leave|leave) pay(ment)?\\b|((?<!not )(?<!n't )(?<!never )\\b(forfeit\\w*|los(e|es|t|ing)|waives?|gives? up)\\b|\\b(will not|won't|cannot|can't|not|never) (be |get |receive |have )?(paid|pay|payment|entitled|due|receive|payable)\\b|\\bno (pay|payment|entitlement)\\b|\\bonly (be |get )?(paid|payable)\\b)[^.]{0,60}\\b(holidays?|annual leave|accrued leave|leave entitlement|untaken leave|unused leave)\\b|\\b(holidays?|annual leave|accrued leave|leave entitlement|untaken leave|unused leave)\\b[^.]{0,60}((?<!not )(?<!n't )(?<!never )\\b(forfeit\\w*|los(e|es|t|ing)|waives?|gives? up)\\b|\\b(will not|won't|cannot|can't|not|never) (be |get |receive |have )?(paid|pay|payment|entitled|due|receive|payable)\\b|\\bno (pay|payment|entitlement)\\b|\\bonly (be |get )?(paid|payable)\\b))|(\\bno (\\w+ )?(holiday|annual leave|leave) pay(ment)?\\b|((?<!not )(?<!n't )(?<!never )\\b(forfeit\\w*|los(e|es|t|ing)|waives?|gives? up)\\b|\\b(will not|won't|cannot|can't|not|never) (be |get |receive |have )?(paid|pay|payment|entitled|due|receive|payable)\\b|\\bno (pay|payment|entitlement)\\b|\\bonly (be |get )?(paid|payable)\\b)[^.]{0,60}\\b(holidays?|annual leave|accrued leave|leave entitlement|untaken leave|unused leave)\\b|\\b(holidays?|annual leave|accrued leave|leave entitlement|untaken leave|unused leave)\\b[^.]{0,60}((?<!not )(?<!n't )(?<!never )\\b(forfeit\\w*|los(e|es|t|ing)|waives?|gives? up)\\b|\\b(will not|won't|cannot|can't|not|never) (be |get |receive |have )?(paid|pay|payment|entitled|due|receive|payable)\\b|\\bno (pay|payment|entitlement)\\b|\\bonly (be |get )?(paid|payable)\\b))[^.]{0,150}(\\b(resign\\w*|dismiss\\w*|sacked|terminat\\w*|leavers?|gross misconduct|final (pay|wages?|salary))\\b|\\b(you|they|he|she|who|employees?|workers?|staff|anyone|someone|colleagues?) (leaves?|quits?)\\b(?! (days?|requests?|entitlement|year|until)\\b| (it|a|your|the|their)\\b(?! (job|company|business|employment|organisation|shop|firm|role|post|team|practice)\\b))|\\bon leaving\\b|\\bleaving (the |your |our |their |without |before |us\\b|employment)|\\b(full|entire|whole|contractual|proper|required|correct) notice\\b|\\bnotice period\\b|\\bwithout (giving |working |serving )?(\\w+ ){0,3}notice\\b)",
+          "why": "Holiday built up and not taken must be paid when someone leaves, however they leave. Leaving without notice doesn't change that.",
+          "unless": "\\b(contractual|additional|extra|enhanced)\\b[^.]{0,20}\\b(holiday|annual leave|leave|days?|entitlement)\\b|\\b(above|in excess of|over and above|beyond|more than|except|other than|apart from)\\b[^.]{0,40}\\b(statut\\w*|legal|5\\.6|28|minimum|the law)"
+        }
+      ],
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Taking holiday before leaving a job",
+      "source": "https://www.gov.uk/holiday-entitlement-rights/taking-holiday-before-leaving-a-job",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "holiday-records": {
+      "topic": "Holiday",
+      "about": "(holiday|annual leave)[^.]{0,30}\\brecords?\\b|\\brecords?\\b[^.]{0,30}(holiday|annual leave)",
+      "only_if_mentioned": true,
+      "says": "Records of annual leave and holiday pay have to be kept for at least 6 years from the date they were made.",
+      "old": [
+        {
+          "near": "(holiday|annual leave)[^.]{0,30}\\brecords?\\b|\\brecords?\\b[^.]{0,30}(holiday|annual leave)",
+          "find": "\\b(shred|destroy|delet|kept|keep|retain|held|hold|stor|dispos|remov|eras)\\w*\\b[^.]{0,60}\\b(one|two|three|four|five|[1-5]|12|18|24|36)[- ](years?|months?)\\b",
+          "why": "Records of annual leave and holiday pay have to be kept for at least 6 years.",
+          "unless": "\\b(six|6)[- ]years?|\\b(sickness|absence|recruitment|payroll) records?\\b"
+        }
+      ],
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Keeping records of holiday",
+      "source": "https://www.acas.org.uk/checking-holiday-entitlement/keeping-records",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "sick-pay-start": {
+      "topic": "Sick pay",
+      "about": "sick(ness)? pay|\\bSSP\\b",
+      "says": "Statutory Sick Pay is due from the first full working day off, whatever someone earns.",
+      "old": [
+        {
+          "near": "sick|\\bSSP\\b",
+          "unless": "(fit|sick) notes?\\b[^.]*days|certificate|\\b(no|without|not any) (more )?waiting days|waiting days?[^.,]{0,40}\\b(no longer|abolished|removed|ended|scrapped)\\b|\\b(abolished|removed|ended|scrapped)\\b[^.,]{0,40}waiting days?|waiting days?[^.,]{0,30}\\b(do not|don't|does not|doesn't|not|never)\\b|\\b(don't|do not|doesn't|does not|no longer) (have|use|apply|operate|count)( any| the)? (\\w+ )?waiting days?",
+          "find": "waiting days?|(first|initial) (three|3) (working |qualifying |calendar )?days|(fourth|4th) (working |qualifying )?day|after (three|3) (working |qualifying )?days|\\bday (four|4)\\b|\\b(three|3) (working |qualifying )?days (are|is|will be|go) (unpaid|not paid|without pay)|\\binitial (three|3)\\b",
+          "why": "The 3 waiting days ended on 6 April 2026. Statutory Sick Pay is due from the first full working day."
+        },
+        {
+          "near": "sick|\\bSSP\\b",
+          "unless": "(fit|sick) notes?\\b|certificate|\\b(company|contractual|occupational|enhanced)\\b|\\b(no longer|used to|before 6 April 2026)\\b|\\b(need not|needn't|doesn't have to|don't have to)\\b",
+          "find": "(?:sick pay|\\bSSP\\b)[^.]{0,80}\\b(once|after|until|when|if|at least|lasts?|minimum|more than)\\b[^.]{0,40}\\b(four|4) (or more )?((consecutive|calendar|full|whole|continuous|successive) ){0,2}days",
+          "why": "Since 6 April 2026 sickness doesn't have to last 4 days in a row. Statutory Sick Pay is due from the first full working day."
+        },
+        {
+          "near": "sick|\\bSSP\\b",
+          "find": "lower earnings limit|\\bLEL\\b|\\bearn(s|ing|ings)?\\b(?:(?!\\b(or|and|then|capped|cap|maximum|up to|lower|subject|flat|rate)\\b)[^.£]){0,40}((£|\\bGBP) ?\\d+|\\d+ ?(pounds|GBP)\\b)",
+          "why": "The earnings limit for Statutory Sick Pay ended on 6 April 2026.",
+          "unless": "\\b(no|without|not any) (more )?(lower )?earnings (limit|threshold)|(limit|threshold)[^.,]{0,40}\\b(no longer|abolished|removed|ended|scrapped)\\b|\\b(abolished|removed|ended|scrapped)\\b[^.,]{0,40}(limit|threshold)|(limit|threshold)[^.,]{0,30}\\b(do not|don't|does not|doesn't|not|never)\\b|\\bearn\\w*\\b[^.£]{0,40}£ ?(?!1[12]\\d(\\.00)?\\b)\\d[^£]{0,80}£"
+        },
+        {
+          "near": "sick pay|\\bSSP\\b",
+          "find": "\\b(fewer|less|more|at least|minimum of|over|under) (than )?\\d+ hours\\b[^.]{0,80}(sick pay|\\bSSP\\b)|(sick pay|\\bSSP\\b)[^.]{0,80}\\b(fewer|less|more|at least|minimum of|over|under) (than )?\\d+ hours\\b",
+          "why": "There's no lowest number of hours for Statutory Sick Pay. It's due from the first full working day, whatever someone earns.",
+          "unless": "\\b(company|contractual|occupational|enhanced)\\b|\\b(no matter|regardless|whether|even if)\\b"
+        },
+        {
+          "near": "statutory sick|\\bSSP\\b",
+          "find": "(statutory sick pay|\\bSSP\\b)[^.]{0,80}\\b(until|unless|once|after|only when)\\b[^.]{0,40}\\bprobation(ary)?\\b|\\bprobation(ary)?\\b[^.]{0,60}\\b(no|not|aren't|isn't|won't)\\b[^.]{0,40}(statutory sick pay|\\bSSP\\b)",
+          "why": "Statutory Sick Pay is due from the first full working day off, in probation too.",
+          "unless": "\\b(company|contractual|occupational|enhanced)\\b"
+        }
+      ],
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Work out your employee's Statutory Sick Pay manually",
+      "source": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "fit-notes": {
+      "topic": "Sick pay",
+      "about": "fit note|sick note|doctor|medical certificate|self-certif",
+      "says": "An employer can ask for a fit note only after more than 7 days in a row off. It can come from a doctor, nurse, occupational therapist, pharmacist or physiotherapist.",
+      "old": [
+        {
+          "near": "",
+          "find": "medical certificates?|doctor'?s (sick )?(note|certificate)",
+          "why": "It's now called a fit note, and a nurse, occupational therapist, pharmacist or physiotherapist can sign one too, not only a doctor.",
+          "unless": "\\bfit notes?\\b|mat ?b1|matern|pregnan|midwife"
+        },
+        {
+          "near": "fit note|note|certificate",
+          "find": "after (two|2|three|3|four|4|five|5|six|6) (working |calendar )?days|(from|on|by) (the )?(day (two|three|four|five|six|seven|[2-7])\\b|(second|third|fourth|fifth|sixth|seventh|[2-7](nd|rd|th)) day)",
+          "why": "Fit notes can only be asked for after more than 7 days in a row, counting days they don't work.",
+          "unless": "self[- ]?cert"
+        },
+        {
+          "near": "fit note|note|certificate",
+          "find": "\\b(more than|over|longer than|exceeding|after|least) (two|2|three|3|four|4|five|5|six|6) ((consecutive|working|calendar|full) )*days?\\b[^.]{0,80}\\b(note|certificate)|\\b(note|certificate)s?\\b[^.]{0,80}\\b(more than|over|longer than|exceeding|least) (two|2|three|3|four|4|five|5|six|6) ((consecutive|working|calendar|full) )*days?\\b",
+          "why": "Fit notes can only be asked for after more than 7 days in a row, counting days they don't work.",
+          "unless": "self[- ]?cert"
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Notice and fit notes",
+      "source": "https://www.gov.uk/employers-sick-pay/notice-and-fit-notes",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "unfair-dismissal": {
+      "topic": "Dismissal and probation",
+      "about": "dismiss|probation|terminat",
+      "says": "Protection from unfair dismissal starts after 6 months in the job, for jobs ending from 1 January 2027. Some reasons are unfair from day one.",
+      "old": [
+        {
+          "near": "unfair|dismiss|qualifying|tribunal|written reasons",
+          "find": "\\b((two|2)[ -]*years?|(24|twenty[- ]four)[ -]*months?)('s|s')?( of)?( continuous)? ?(service|employment|qualifying)?",
+          "why": "For jobs ending from 1 January 2027, protection from unfair dismissal starts after 6 months, not 2 years.",
+          "unless": "redundan|\\b(six|6)[- ]months?|\\bnotice\\b|\\b(each|every)( full| complete| whole)? year"
+        }
+      ],
+      "in_force_from": "2027-01-01",
+      "where": "Great Britain",
+      "source_title": "Dismissals: law changes",
+      "source": "https://www.acas.org.uk/dismissals/law-changes",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "disciplinary": {
+      "topic": "Discipline and grievance",
+      "about": "disciplin|grievance|misconduct|warning",
+      "says": "Procedures should follow the Acas Code: look into it, tell them in writing, meet, let them bring a companion, decide, and offer an appeal.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Acas Code of Practice on disciplinary and grievance procedures",
+      "source": "https://www.acas.org.uk/acas-code-of-practice-on-disciplinary-and-grievance-procedures",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "companion": {
+      "topic": "Discipline and grievance",
+      "about": "disciplin|grievance|misconduct|warning|probation",
+      "says": "Someone can ask to bring a work colleague or a trade union representative to a meeting that could end in a formal warning or dismissal, probation meetings included.",
+      "old": [
+        {
+          "near": "probation|disciplin|meeting|hearing",
+          "find": "no right to (be accompanied|bring)|not (be )?(entitled|allowed) to (be accompanied|bring)|may not (be accompanied|bring)",
+          "why": "They can ask to bring a colleague or union representative to a meeting that could end in a formal warning or dismissal, even in probation.",
+          "unless": "solicitor|lawyer|barrister|legal|investigat"
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Probation and dismissal",
+      "source": "https://www.acas.org.uk/probation-periods/dismissal",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "tribunal-time": {
+      "topic": "Discipline and grievance",
+      "about": "tribunal",
+      "says": "Most tribunal claims can be made up to 6 months less a day after the problem, for things that happen from 1 October 2026 (breach of contract in Scotland, from 9 November 2026).",
+      "old": [
+        {
+          "near": "tribunal",
+          "find": "(three|3)[ -]?months?|12 weeks|twelve weeks",
+          "why": "For most problems from 1 October 2026 the limit is 6 months less a day, not 3 months.",
+          "unless": "^(?!.*tribunal).*grievance|\\b(six|6)[- ]months?|\\bexpenses?\\b|^(?=.*breach of contract)(?=.*\\bscot)(?=.*\\b(october 2026|before 9 november|(to|until|till) 8 november))",
+          "unless_in": {
+            "scotland": "^(?=.*breach of contract)(?=.*\\b(october 2026|before 9 november|(to|until|till) 8 november))"
+          }
+        }
+      ],
+      "in_force_from": "2026-10-01",
+      "where": "Great Britain",
+      "source_title": "Employment tribunal time limits",
+      "source": "https://www.acas.org.uk/employment-tribunal-time-limits",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "written-statement": {
+      "topic": "Contracts",
+      "about": "written statement|statement of (main )?(terms|particulars)|contract of employment|employment contract",
+      "says": "The main written terms are due on or before the first day of work.",
+      "old": [
+        {
+          "near": "written statement|statement of|contract",
+          "find": "within (two|2) months|within (eight|8) weeks|within the first (month|two months)",
+          "why": "The main written statement is due on or before the first day. Only a few items, such as pension and optional training, can follow within 2 months.",
+          "unless": "\\bwider\\b|\\brest of\\b|\\bremaining\\b|^(?!.*\\b(main|principal|written) statement).*\\b(pension|training|disciplin|grievance|collective)|\\bchang"
+        },
+        {
+          "near": "written statement|statement of|contract",
+          "find": "\\bchang[^.]{0,80}within (two|2|three|3) months|within (two|2|three|3) months[^.]{0,40}\\bchang",
+          "why": "Changes to the written statement have to be given within one month of making them."
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Written statement of employment particulars",
+      "source": "https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "union-statement": {
+      "topic": "Contracts",
+      "about": "trade union|union",
+      "says": "Every new worker gets the government's statement about the right to join a trade union by their first day, and everyone gets it or a reminder by 5 April each year.",
+      "in_force_from": "2027-01-01",
+      "where": "Great Britain",
+      "source_title": "Duty to inform workers of their right to join a trade union",
+      "source": "https://www.acas.org.uk/duty-to-inform-workers-of-their-right-to-join-a-trade-union",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "flexible-working": {
+      "topic": "Flexible working",
+      "about": "flexible working|flexi|hybrid|home ?working",
+      "says": "Any employee can ask from their first day, twice in 12 months. The employer must talk to them before saying no, and decide within 2 months, appeal included, unless they both agree to longer.",
+      "old": [
+        {
+          "near": "flexible",
+          "find": "26[ -]weeks?|(six|6)[ -]months?|(one|1)[ -]years?|after (completing|passing) (their )?probation",
+          "why": "Any employee can ask from their first day in the job.",
+          "unless": "\\btrial\\b"
+        },
+        {
+          "near": "flexible",
+          "find": "\\b(one|1|a single) (statutory |flexible[- ]working )*(request|application)|\\bonce (a|per|every|in any)|only one",
+          "why": "An employee can make 2 requests in 12 months.",
+          "unless": "\\bat (a|any one|the same|one) time|\\bat once\\b|\\blive\\b"
+        },
+        {
+          "near": "flexible",
+          "find": "(three|3)[ -]months?",
+          "why": "The decision, appeal included, is due within 2 months, unless they both agree to longer.",
+          "unless": "\\btrial\\b|^(?!.*\\bunless\\b).*\\bagree|\\b(two|2) months?\\b.*\\bagree"
+        },
+        {
+          "near": "request",
+          "whole": "flexible[- ]working",
+          "find": "\\b(one|1|a single|only one) (written )?(request|application)s? (may|can|will|is|per|a|in|every|each)\\b",
+          "why": "An employee can make 2 requests in 12 months.",
+          "unless": "\\bat (a|any one|the same|one) time|\\bat once\\b|\\blive\\b|\\bholiday\\b|\\bleave\\b"
+        },
+        {
+          "near": "request|decid|decision",
+          "whole": "flexible[- ]working",
+          "find": "\\b(decision|decide|respond|reply|response)\\b[^.]{0,50}\\b(three|3)[ -]months?\\b|\\b(three|3)[ -]months? (to|in which to) (decide|respond|reply|consider)|\\b(three|3)[ -]months? of (receiving |getting )?(the|your|a) (request|application)",
+          "why": "The decision, appeal included, is due within 2 months, unless they both agree to longer.",
+          "unless": "\\btrial\\b|^(?!.*\\bunless\\b).*\\bagree|\\b(two|2) months?\\b.*\\bagree|\\bgrievance|\\btribunal"
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Applying for flexible working",
+      "source": "https://www.gov.uk/flexible-working/applying-for-flexible-working",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "paternity": {
+      "topic": "Family leave",
+      "about": "paternity",
+      "says": "Paternity leave is a right from the first day in the job. Paternity pay still needs 26 weeks. Leave can be two separate weeks, any time in the first 52 weeks.",
+      "old": [
+        {
+          "near": "paternity (pay (and|or|&) )?leave",
+          "unless": "day[ -]one|first day (in|of) (the|their) (job|employment)|paternity pay\\b(?! and leave)|\\bSPP\\b",
+          "find": "26[ -]weeks?|(six|6)[ -]months?|qualifying (service|week)",
+          "why": "Paternity leave has been a right from day one since 6 April 2026. Only the pay needs 26 weeks."
+        },
+        {
+          "near": "paternity",
+          "find": "56 days|(eight|8) weeks|one block|single block|consecutive weeks",
+          "why": "Leave can be taken as two separate weeks, within 52 weeks of the birth.",
+          "unless": "\\btwo (separate |one[- ]week )?blocks|separate (weeks|blocks)|\\bor (in |as )?two (separate|blocks|one|single)\\b|at different times|\\b(two|2) separate\\b|\\b(death|dies|died)\\b"
+        }
+      ],
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Paternity pay and leave: eligibility",
+      "source": "https://www.gov.uk/paternity-pay-leave/eligibility",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "parental-leave": {
+      "topic": "Family leave",
+      "about": "parental leave",
+      "says": "Unpaid parental leave is a right from the first day in the job: up to 18 weeks for each child under 18.",
+      "old": [
+        {
+          "near": "parental leave",
+          "find": "\\b(one|1|a)[ -]years?('s|s')?( of)?( continuous)? (service|employment)|after (one|1|a) year|(twelve|12)[ -]months?",
+          "why": "Unpaid parental leave has been a right from day one since 6 April 2026.",
+          "unless": "shared parental"
+        },
+        {
+          "near": "parental leave",
+          "find": "under (the age of )?(five|5)\\b|(fifth|5th) birthday|(thirteen|13) weeks",
+          "why": "It's up to 18 weeks for each child, until they turn 18.",
+          "unless": "shared parental"
+        }
+      ],
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Employment Rights Act: timeline",
+      "source": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "carers-leave": {
+      "topic": "Family leave",
+      "about": "carer'?s'? leave|carers",
+      "says": "A week's unpaid carer's leave every 12 months, from the first day in the job.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Unpaid carer's leave",
+      "source": "https://www.gov.uk/carers-leave",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30",
+      "old": [
+        {
+          "near": "carer'?s'? leave|carers",
+          "find": "\\b(one|1|a)[ -]years?('s|s')?( of)?( continuous)? (service|employment)|after (one|1|a) year",
+          "why": "Carer's leave is a right from the first day in the job."
+        }
+      ]
+    },
+    "parental-bereavement": {
+      "topic": "Family leave",
+      "about": "bereave|compassionate",
+      "says": "Time off when a child under 18 dies, or after a stillbirth after 24 weeks of pregnancy.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Statutory Parental Bereavement Pay and Leave",
+      "source": "https://www.gov.uk/parental-bereavement-pay-leave",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "neonatal": {
+      "topic": "Family leave",
+      "about": "neonatal|premature",
+      "says": "A week's leave for every 7 full days in a row a new baby is in neonatal care that starts in the first 28 days after birth, up to 12 weeks, on top of other family leave. Care after leaving hospital can count too.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Neonatal Care Pay and Leave",
+      "source": "https://www.gov.uk/neonatal-care-pay-leave",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30",
+      "old": [
+        {
+          "near": "neonatal",
+          "find": "\\bhospital\\b[^.]{0,30}\\bonly\\b|\\bonly\\b[^.]{0,60}\\bhospital\\b|\\bmust (still )?be in (a )?hospital",
+          "why": "Medical care after leaving hospital counts too, when it's under a consultant with visits or checks the hospital arranges. So does palliative or end of life care.",
+          "unless": "\\b(also|as well as|not only|or) [^.]{0,60}(after|leaving|consultant|palliative|home)"
+        }
+      ]
+    },
+    "sexual-harassment": {
+      "topic": "Harassment and equality",
+      "about": "harass",
+      "says": "Employers must take all reasonable steps to prevent sexual harassment, including by customers and other outsiders.",
+      "old": [
+        {
+          "near": "sexual|harass",
+          "find": "(?<!all )\\breasonable steps",
+          "why": "Since 30 October 2026 the duty is to take all reasonable steps, not just reasonable steps.",
+          "unless": "\\ball\\b[^.]{0,40}\\breasonable steps"
+        }
+      ],
+      "in_force_from": "2026-10-30",
+      "where": "Great Britain",
+      "source_title": "Preventing sexual harassment",
+      "source": "https://www.acas.org.uk/sexual-harassment/steps-for-employers-to-prevent-sexual-harassment",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "equality": {
+      "topic": "Harassment and equality",
+      "about": "equal|discriminat|diversity",
+      "says": "The Equality Act 2010 replaced the earlier discrimination laws.",
+      "old": [
+        {
+          "near": "",
+          "find": "Disability Discrimination Act|Sex Discrimination Act|Race Relations Act|Equal Pay Act|Employment Equality \\([^)]*\\) Regulations",
+          "why": "The Equality Act 2010 replaced this."
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Equality Act 2010: guidance",
+      "source": "https://www.gov.uk/guidance/equality-act-2010-guidance",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "retirement": {
+      "topic": "Harassment and equality",
+      "about": "retire",
+      "says": "There's no default retirement age. A fixed age needs a good reason.",
+      "old": [
+        {
+          "near": "retire",
+          "find": "\\b(60|65|66|67)\\b|default retirement age|normal retirement age|compulsory",
+          "why": "The default retirement age of 65 no longer exists. An employer needs a good reason to set one.",
+          "unless": "\\bno (default|fixed|normal|set|compulsory)\\b|\\b(don't|do not|doesn't|does not) (have|set|operate)\\b|no longer|not (have to )?retire|state pension"
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Working after State Pension age",
+      "source": "https://www.gov.uk/working-retirement-pension-age",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "whistleblowing": {
+      "topic": "Raising concerns",
+      "about": "whistle|public interest|raising (a )?concerns?",
+      "says": "People are protected from day one if they report wrongdoing in the public interest.",
+      "old": [
+        {
+          "near": "whistle|disclos",
+          "find": "after (six|6|twelve|12|24) months|(two|2|24)[ -]*(years?|months?) service",
+          "why": "Protection starts from the beginning of the job."
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Whistleblowing at work",
+      "source": "https://www.acas.org.uk/whistleblowing-at-work",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "data-protection": {
+      "topic": "Data protection",
+      "about": "data protection|GDPR|personal (data|information)|confidential",
+      "says": "The law is the UK GDPR and the Data Protection Act 2018.",
+      "old": [
+        {
+          "near": "",
+          "find": "Data Protection Act 1998|\\bDPA 1998",
+          "why": "The Data Protection Act 2018 and the UK GDPR replaced this."
+        }
+      ],
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Data protection",
+      "source": "https://www.gov.uk/data-protection",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "tips": {
+      "topic": "Tips",
+      "about": "\\btips?\\b|gratuit|service charge",
+      "says": "From 1 January 2027, employers must consult before they write, change or review a tipping policy, and review it at least every 3 years.",
+      "in_force_from": "2027-01-01",
+      "where": "Great Britain",
+      "source_title": "Tips and service charges: January 2027 law changes",
+      "source": "https://www.acas.org.uk/tips-and-service-charges/january-2027-law-changes",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30",
+      "only_if_mentioned": true,
+      "old": [
+        {
+          "near": "\\btips?\\b|\\btipping\\b|gratuit|service charge",
+          "find": "\\b(no|not|without|never|don't|won't|needn't)\\b[^.]{0,40}\\bconsult",
+          "why": "From 1 January 2027 employers must consult before they write, change or review a tipping policy, even if nothing changes.",
+          "unless": "\\b(not|never|won't|don't|no)\\b[^.]{0,80}\\bwithout\\b[^.]{0,20}\\bconsult"
+        }
+      ]
+    },
+    "ndas": {
+      "topic": "Confidentiality",
+      "about": "non-disclosure|\\bNDA|confidentiality agreement|settlement agreement",
+      "says": "From 31 January 2027, clauses that stop workers speaking about harassment or discrimination won't be enforceable.",
+      "in_force_from": "2027-01-31",
+      "where": "Great Britain",
+      "source_title": "Employment Rights Act 2025",
+      "source": "https://www.acas.org.uk/employment-rights-act-2025",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30",
+      "only_if_mentioned": true
+    },
+    "notice": {
+      "topic": "Dismissal and probation",
+      "about": "\\bnotice\\b[^.]{0,80}\\b(week|month|terminat|dismiss|leav|end|employment|probation)|\\b(terminat|dismiss|resign|probation|end(ing)? ((your|their|the) )?employment)\\w*[^.]{0,80}\\bnotice\\b",
+      "only_if_mentioned": true,
+      "says": "Someone employed for between 1 month and 2 years is due at least 1 week's notice, in probation too. After 2 years it's a week for each full year, up to 12.",
+      "old": [
+        {
+          "near": "notice",
+          "find": "\\b(without|no|with no|any) (prior )?notice\\b",
+          "why": "After 1 month in the job, the law gives at least 1 week's notice, in probation too. Only gross misconduct is different.",
+          "unless": "gross|summar|serious|misconduct|first month|\\b(one|1|a) month\\b|short[- ]notice|\\b(don't|do not|doesn't|didn't) (give|work|need)|\\bwithout (giving|working)|\\b(first|less than) (four|4) weeks|\\bcasual|\\bvisit|\\binspect|\\bsearch|\\bchang(e|ed) (this|the|these|any)|\\bamend|\\bpolic(y|ies)\\b|\\binterview|\\bshift|\\brota|\\b(you|they|he|she|who|employees?|workers?|staff|anyone|someone) (leaves?|resigns?|quits?|walks? out)\\b[^.]{0,20}\\bwithout\\b|\\b(resign\\w*|leaving|quitting) without\\b"
+        }
+      ],
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Dismissal: notice periods and payments",
+      "source": "https://www.gov.uk/dismissal/notice-periods-payments",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "shop-deductions": {
+      "topic": "Pay",
+      "about": "\\btills?\\b[^.]{0,60}(short|deduct|loss|discrepan)|\\b(shortfalls?|shortages?|missing stock|stock loss(es)?)\\b",
+      "only_if_mentioned": true,
+      "says": "In retail, such as shops and restaurants, no more than 10% of gross pay can be taken each pay period for till or stock shortfalls. The rest can come out of the next ones, or out of final pay.",
+      "old": [
+        {
+          "near": "\\b(shortfall|shortage|missing stock|stock loss|till)|\\bdeduct",
+          "whole": "\\btills?\\b|\\b(shortfalls?|shortages?|missing stock|stock loss)",
+          "find": "\\b(deducted|taken|recovered|deduct|paid back)\\b[^.]{0,20}\\bin full\\b|\\b(full|whole|entire|total) (amount|cost|value|sum|shortage|shortfall)\\b[^.]{0,40}\\b(deducted|taken|recovered)|\\b(deduct|recover|take)\\b[^.]{0,20}\\b(full|whole|entire|total) (amount|cost|value|sum|shortage|shortfall)",
+          "why": "In retail, no more than 10% of gross pay can be taken each pay period for a shortfall, until their final pay.",
+          "unless": "\\b10 ?%|ten per ?cent|\\bfinal (pay|wage|salary)"
+        }
+      ],
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Understanding your pay: deductions from your pay",
+      "source": "https://www.gov.uk/understanding-your-pay/deductions-from-your-pay",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "antenatal": {
+      "topic": "Family leave",
+      "about": "antenatal|(pregnan|matern|midwife)[^.]{0,40}appointment|appointment[^.]{0,40}(pregnan|matern|midwife)",
+      "only_if_mentioned": true,
+      "says": "Employers must give pregnant employees time off for antenatal care, at their normal rate of pay.",
+      "old": [
+        {
+          "near": "antenatal|pregnan|midwife",
+          "find": "\\bunpaid\\b|\\bannual leave\\b|\\bholiday\\b|\\boutside (of )?(working|work|normal|office) hours|\\bown time\\b|\\bincludes? (all )?(antenatal|pregnancy) appointments",
+          "why": "Time off for antenatal care is paid, at their normal rate, and can be in working hours.",
+          "unless": "\\b(partner|father|paid time off|normal (rate|pay)|full pay|not (have to|need to|be asked to))\\b|\\b(don't|do not|needn't|never) (have to |need to )?(use|take)"
+        }
+      ],
+      "in_force_from": "2026-04-06",
+      "where": "Great Britain",
+      "source_title": "Pregnant employees' rights",
+      "source": "https://www.gov.uk/working-when-pregnant-your-rights",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    }
+  }
+}

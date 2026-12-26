@@ -1,0 +1,17 @@
+{
+  "about": "The limits on statutory redundancy pay. They change every April.",
+  "rules": {
+    "redundancy-limits": {
+      "says": "A week's pay counts for up to £751, and the most statutory redundancy pay anyone can get is £22,530. It needs 2 years in the job.",
+      "week": "751",
+      "most": "22530",
+      "in_force_from": "2026-04-06",
+      "in_force_to": "2027-04-05",
+      "where": "Great Britain",
+      "source_title": "Redundancy pay",
+      "source": "https://www.gov.uk/redundancy-your-rights/redundancy-pay",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    }
+  }
+}

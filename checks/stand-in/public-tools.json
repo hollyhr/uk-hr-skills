@@ -1,0 +1,1970 @@
+{
+ "about": "Four of the HollyHR connector's tools, copied word for word from its public description. Nothing here came from anywhere else.",
+ "source": "https://app.hollyhr.com/.well-known/mcp/server-card.json",
+ "described_at": [
+  "https://developers.hollyhr.com/mcp-tools",
+  "https://developers.hollyhr.com/mcp-protocol"
+ ],
+ "read_on": "2026-12-26",
+ "tools": [
+  {
+   "name": "get_my_needs_you",
+   "title": "Get My Needs You",
+   "description": "Use first for what needs the user's attention (Home > Needs you). Keep the limits in message. If incomplete is true, say the check was partial and offer links.home. Even a complete result covers only what this app can see. Never infer that Home is clear. not_checked, on compliance_deadlines and on a request, names what couldn't be checked there: null means not checked, never none. Includes time off to decide (team clashes with names and dates only, holiday balance, department limits and certificate cover), documents to sign or confirm, onboarding steps for the user and starters, and compliance deadlines for authorised admins with documents:read and people:read. home_items lists other groups this app can see, most urgent first, including assigned checks, reports' probation and fixed-term endings and, with admin read rights, missing right-to-work checks, sickness for payroll (count only), missing details and leavers. not_on_plan lists excluded areas. Acts as the person who connected this AI app, with exactly what they can do in HollyHR.",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "days_ahead": {
+      "default": 30,
+      "description": "Admin compliance lookahead window in days, 1 to 90. Default 30. Ignored when compliance deadlines are not included for this caller.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 90
+     }
+    },
+    "additionalProperties": false
+   },
+   "outputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "today": {
+      "type": "string"
+     },
+     "message": {
+      "type": "string",
+      "description": "Summary limited to what this app could check."
+     },
+     "incomplete": {
+      "type": "boolean",
+      "description": "A read failed. False still means only what this app can see."
+     },
+     "not_on_plan": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "documents",
+        "onboarding"
+       ]
+      }
+     },
+     "links": {
+      "type": "object",
+      "properties": {
+       "home": {
+        "type": "string"
+       },
+       "notifications": {
+        "type": "string"
+       },
+       "my_documents": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "my_onboarding": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "onboarding": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "home",
+       "notifications",
+       "my_documents",
+       "my_onboarding",
+       "onboarding"
+      ],
+      "additionalProperties": false
+     },
+     "pending_approvals": {
+      "type": "object",
+      "properties": {
+       "total": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "truncated": {
+        "type": "boolean"
+       },
+       "link": {
+        "type": "string"
+       },
+       "requests": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "id": {
+           "type": "string"
+          },
+          "requester_name": {
+           "type": "string"
+          },
+          "type": {
+           "type": "string"
+          },
+          "start_date": {
+           "type": "string"
+          },
+          "end_date": {
+           "type": "string"
+          },
+          "is_from_half_day": {
+           "type": "boolean"
+          },
+          "is_to_half_day": {
+           "type": "boolean"
+          },
+          "half_day_period": {
+           "anyOf": [
+            {
+             "type": "string",
+             "enum": [
+              "morning",
+              "afternoon"
+             ]
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "amount": {
+           "type": "number"
+          },
+          "unit": {
+           "type": "string"
+          },
+          "as_delegate": {
+           "type": "boolean"
+          },
+          "team_clashes": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "name": {
+              "type": "string"
+             },
+             "start_date": {
+              "type": "string"
+             },
+             "end_date": {
+              "type": "string"
+             },
+             "waiting": {
+              "type": "boolean"
+             }
+            },
+            "required": [
+             "name",
+             "start_date",
+             "end_date"
+            ],
+            "additionalProperties": false
+           },
+           "description": "Only people whose time off the user can see."
+          },
+          "team_clashes_total": {
+           "type": "integer",
+           "minimum": 0,
+           "maximum": 9007199254740991
+          },
+          "over_limit": {
+           "anyOf": [
+            {
+             "type": "object",
+             "properties": {
+              "message": {
+               "type": "string"
+              },
+              "department": {
+               "type": "string",
+               "description": "The department, 'Whole company' or 'Two people who cover for each other'."
+              },
+              "team_size": {
+               "type": "integer",
+               "minimum": 0,
+               "maximum": 9007199254740991
+              },
+              "most_off": {
+               "type": "integer",
+               "minimum": 1,
+               "maximum": 9007199254740991
+              },
+              "limit": {
+               "type": "integer",
+               "minimum": 1,
+               "maximum": 9007199254740991
+              },
+              "blocks": {
+               "type": "boolean"
+              },
+              "dates": {
+               "type": "array",
+               "items": {
+                "type": "string"
+               }
+              }
+             },
+             "required": [
+              "message",
+              "department",
+              "team_size",
+              "most_off",
+              "limit",
+              "blocks",
+              "dates"
+             ],
+             "additionalProperties": false
+            },
+            {
+             "type": "null"
+            }
+           ],
+           "description": "null when within the limit, or when not_checked names it."
+          },
+          "certificate_warnings": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "policy_notes": {
+           "anyOf": [
+            {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "kind": {
+                "type": "string",
+                "enum": [
+                 "short_notice",
+                 "during_probation",
+                 "payroll_sent"
+                ]
+               },
+               "message": {
+                "type": "string"
+               }
+              },
+              "required": [
+               "kind",
+               "message"
+              ],
+              "additionalProperties": false
+             }
+            },
+            {
+             "type": "null"
+            }
+           ],
+           "description": "null when not checked, never none."
+          },
+          "not_checked": {
+           "type": "array",
+           "items": {
+            "type": "string",
+            "enum": [
+             "over_limit",
+             "certificate_warnings",
+             "policy_notes"
+            ]
+           },
+           "description": "Checks that couldn't be made. Tell the user to check them in HollyHR."
+          },
+          "balance": {
+           "type": "object",
+           "properties": {
+            "status": {
+             "type": "string",
+             "enum": [
+              "ok",
+              "unlimited",
+              "not_tracked",
+              "not_shown",
+              "irregular_hours",
+              "uncounted_year",
+              "unconfirmed",
+              "unavailable"
+             ]
+            },
+            "covers_request": {
+             "type": [
+              "boolean",
+              "null"
+             ]
+            },
+            "remaining_after_request": {
+             "type": [
+              "number",
+              "null"
+             ]
+            },
+            "unit": {
+             "anyOf": [
+              {
+               "type": "string",
+               "enum": [
+                "days",
+                "hours"
+               ]
+              },
+              {
+               "type": "null"
+              }
+             ]
+            },
+            "leave_year": {
+             "type": [
+              "string",
+              "null"
+             ]
+            },
+            "years": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "leave_year": {
+                "type": "string"
+               },
+               "used": {
+                "type": "number"
+               },
+               "remaining_after_request": {
+                "type": "number"
+               },
+               "covers_request": {
+                "type": "boolean"
+               }
+              },
+              "required": [
+               "leave_year",
+               "remaining_after_request",
+               "covers_request"
+              ],
+              "additionalProperties": false
+             }
+            }
+           },
+           "required": [
+            "status",
+            "covers_request",
+            "remaining_after_request",
+            "unit",
+            "leave_year"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "required": [
+          "id",
+          "requester_name",
+          "type",
+          "start_date",
+          "end_date",
+          "is_from_half_day",
+          "is_to_half_day",
+          "half_day_period",
+          "amount",
+          "unit",
+          "as_delegate",
+          "team_clashes",
+          "team_clashes_total",
+          "over_limit",
+          "policy_notes",
+          "not_checked",
+          "balance"
+         ],
+         "additionalProperties": false
+        }
+       }
+      },
+      "required": [
+       "total",
+       "truncated",
+       "link",
+       "requests"
+      ],
+      "additionalProperties": false
+     },
+     "documents_to_sign": {
+      "type": "object",
+      "properties": {
+       "included": {
+        "type": "boolean"
+       },
+       "total": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "overdue_count": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "truncated": {
+        "type": "boolean"
+       },
+       "link": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "items": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "id": {
+           "type": "string"
+          },
+          "name": {
+           "type": "string"
+          },
+          "action": {
+           "type": "string",
+           "enum": [
+            "sign",
+            "read_and_confirm"
+           ]
+          },
+          "status": {
+           "type": "string",
+           "enum": [
+            "to_do",
+            "overdue",
+            "expiring",
+            "expired"
+           ]
+          },
+          "due_date": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "sign_in_hollyhr_url": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "id",
+          "name",
+          "action",
+          "status",
+          "due_date",
+          "sign_in_hollyhr_url"
+         ],
+         "additionalProperties": false
+        }
+       }
+      },
+      "required": [
+       "included",
+       "total",
+       "overdue_count",
+       "truncated",
+       "link",
+       "items"
+      ],
+      "additionalProperties": false
+     },
+     "onboarding_tasks": {
+      "type": "object",
+      "properties": {
+       "included": {
+        "type": "boolean"
+       },
+       "total": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "overdue_count": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "truncated": {
+        "type": "boolean"
+       },
+       "my_onboarding_url": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "onboarding_url": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "my_onboarding": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "id": {
+           "type": "string"
+          },
+          "title": {
+           "type": "string"
+          },
+          "starter_name": {
+           "type": "string"
+          },
+          "due_date": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "status": {
+           "type": "string",
+           "enum": [
+            "to_do",
+            "in_progress",
+            "waiting",
+            "overdue",
+            "done",
+            "not_needed",
+            "needs_attention",
+            "expiring",
+            "expired",
+            "cancelled"
+           ]
+          },
+          "how": {
+           "anyOf": [
+            {
+             "type": "string",
+             "enum": [
+              "tick_off",
+              "read_or_sign_in_hollyhr",
+              "upload_evidence_in_hollyhr",
+              "nothing_to_do_now"
+             ]
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "link": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "id",
+          "title",
+          "due_date",
+          "status",
+          "how",
+          "link"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "for_starters": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "id": {
+           "type": "string"
+          },
+          "title": {
+           "type": "string"
+          },
+          "starter_name": {
+           "type": "string"
+          },
+          "due_date": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "status": {
+           "type": "string",
+           "enum": [
+            "to_do",
+            "in_progress",
+            "waiting",
+            "overdue",
+            "done",
+            "not_needed",
+            "needs_attention",
+            "expiring",
+            "expired",
+            "cancelled"
+           ]
+          },
+          "how": {
+           "anyOf": [
+            {
+             "type": "string",
+             "enum": [
+              "tick_off",
+              "read_or_sign_in_hollyhr",
+              "upload_evidence_in_hollyhr",
+              "nothing_to_do_now"
+             ]
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "link": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "id",
+          "title",
+          "due_date",
+          "status",
+          "how",
+          "link"
+         ],
+         "additionalProperties": false
+        }
+       }
+      },
+      "required": [
+       "included",
+       "total",
+       "overdue_count",
+       "truncated",
+       "my_onboarding_url",
+       "onboarding_url",
+       "my_onboarding",
+       "for_starters"
+      ],
+      "additionalProperties": false
+     },
+     "compliance_deadlines": {
+      "anyOf": [
+       {
+        "type": "object",
+        "properties": {
+         "included": {
+          "type": "boolean",
+          "const": true
+         },
+         "days_ahead": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 90
+         },
+         "window_until": {
+          "type": "string"
+         },
+         "total": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991,
+          "description": "Found in what was checked. See not_checked."
+         },
+         "not_checked": {
+          "type": "array",
+          "items": {
+           "type": "string",
+           "enum": [
+            "expiring_documents",
+            "right_to_work",
+            "unsigned_documents",
+            "probation_ends"
+           ]
+          },
+          "description": "Kinds of deadline this app couldn't check. It doesn't say whether any exist."
+         },
+         "links": {
+          "type": "object",
+          "properties": {
+           "expiring": {
+            "type": [
+             "string",
+             "null"
+            ]
+           },
+           "unsigned_documents": {
+            "type": [
+             "string",
+             "null"
+            ]
+           },
+           "probation_due": {
+            "type": [
+             "string",
+             "null"
+            ]
+           }
+          },
+          "required": [
+           "expiring",
+           "unsigned_documents",
+           "probation_due"
+          ],
+          "additionalProperties": false
+         },
+         "expiring_documents_and_right_to_work": {
+          "type": "object",
+          "properties": {
+           "total": {
+            "anyOf": [
+             {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+             },
+             {
+              "type": "null"
+             }
+            ],
+            "description": "null when not checked, never none."
+           },
+           "truncated": {
+            "type": "boolean"
+           },
+           "items": {
+            "anyOf": [
+             {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "kind": {
+                 "type": "string",
+                 "enum": [
+                  "document",
+                  "right_to_work"
+                 ]
+                },
+                "person_id": {
+                 "type": "string"
+                },
+                "name": {
+                 "type": "string"
+                },
+                "title": {
+                 "type": "string"
+                },
+                "document_type": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "due_on": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "status": {
+                 "type": "string",
+                 "enum": [
+                  "overdue",
+                  "due_soon",
+                  "file_to_follow"
+                 ]
+                },
+                "link": {
+                 "type": "string"
+                }
+               },
+               "required": [
+                "kind",
+                "person_id",
+                "name",
+                "title",
+                "document_type",
+                "due_on",
+                "status",
+                "link"
+               ],
+               "additionalProperties": false
+              }
+             },
+             {
+              "type": "null"
+             }
+            ],
+            "description": "null when not checked, never none."
+           }
+          },
+          "required": [
+           "total",
+           "truncated",
+           "items"
+          ],
+          "additionalProperties": false
+         },
+         "unsigned_documents": {
+          "type": "object",
+          "properties": {
+           "total": {
+            "anyOf": [
+             {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+             },
+             {
+              "type": "null"
+             }
+            ],
+            "description": "null when not checked, never none."
+           },
+           "truncated": {
+            "type": "boolean"
+           },
+           "items": {
+            "anyOf": [
+             {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "person_id": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "name": {
+                 "type": "string"
+                },
+                "document": {
+                 "type": "string"
+                },
+                "action": {
+                 "type": "string",
+                 "enum": [
+                  "sign",
+                  "read_and_confirm"
+                 ]
+                },
+                "status": {
+                 "type": "string",
+                 "enum": [
+                  "overdue",
+                  "expired",
+                  "expiring",
+                  "pending"
+                 ]
+                },
+                "due_on": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "expires_on": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "shared_on": {
+                 "type": "string"
+                },
+                "link": {
+                 "type": "string"
+                }
+               },
+               "required": [
+                "person_id",
+                "name",
+                "document",
+                "action",
+                "status",
+                "due_on",
+                "expires_on",
+                "shared_on",
+                "link"
+               ],
+               "additionalProperties": false
+              }
+             },
+             {
+              "type": "null"
+             }
+            ],
+            "description": "null when not checked, never none."
+           }
+          },
+          "required": [
+           "total",
+           "truncated",
+           "items"
+          ],
+          "additionalProperties": false
+         },
+         "probation_ends": {
+          "type": "object",
+          "properties": {
+           "total": {
+            "anyOf": [
+             {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+             },
+             {
+              "type": "null"
+             }
+            ],
+            "description": "null when not checked, never none."
+           },
+           "truncated": {
+            "type": "boolean"
+           },
+           "items": {
+            "anyOf": [
+             {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "person_id": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "name": {
+                 "type": "string"
+                },
+                "job_title": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "department": {
+                 "type": [
+                  "string",
+                  "null"
+                 ]
+                },
+                "probation_ends_on": {
+                 "type": "string"
+                },
+                "status": {
+                 "type": "string",
+                 "enum": [
+                  "overdue",
+                  "due_soon"
+                 ]
+                },
+                "link": {
+                 "type": "string"
+                }
+               },
+               "required": [
+                "person_id",
+                "name",
+                "job_title",
+                "department",
+                "probation_ends_on",
+                "status",
+                "link"
+               ],
+               "additionalProperties": false
+              }
+             },
+             {
+              "type": "null"
+             }
+            ],
+            "description": "null when not checked, never none."
+           }
+          },
+          "required": [
+           "total",
+           "truncated",
+           "items"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "required": [
+         "included",
+         "days_ahead",
+         "window_until",
+         "total",
+         "not_checked",
+         "links",
+         "expiring_documents_and_right_to_work",
+         "unsigned_documents",
+         "probation_ends"
+        ],
+        "additionalProperties": false
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "home_items": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "kind": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "detail": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "count": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 9007199254740991
+        },
+        "overdue": {
+         "type": "boolean"
+        },
+        "link": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "kind",
+        "title",
+        "detail",
+        "count",
+        "overdue",
+        "link"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "today",
+     "message",
+     "incomplete",
+     "not_on_plan",
+     "links",
+     "pending_approvals",
+     "documents_to_sign",
+     "onboarding_tasks",
+     "compliance_deadlines",
+     "home_items"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+   }
+  },
+  {
+   "name": "list_time_off_to_decide",
+   "title": "List Time Off To Decide",
+   "description": "Use this to see the time-off requests waiting for the user's decision as a manager or as someone a manager handed approvals to: the next ten by start date, each with bounded same-team approved-absence clashes (names and dates only, no reasons or leave types), whether the requester's remaining balance covers the request, over_limit when approving it would take more of their department off than its limit allows (when its blocks is true, they approve it in HollyHR), certificate_warnings when approving would leave too few qualified people, or a location with no first aider or fire warden, and policy_notes when it came at shorter notice than the leave policy asks, starts during probation, or is for past days in a pay period payroll already has (advice for the decision: none stops it). not_checked names any of these that couldn't be checked: say so before they decide. Acts as the person who connected this AI app, with exactly what they can do in HollyHR. Other people's leave shows as \"Annual leave\" or \"Absence\".",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+   },
+   "outputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "requests": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "requester_name": {
+         "type": "string"
+        },
+        "type": {
+         "type": "string"
+        },
+        "start_date": {
+         "type": "string"
+        },
+        "end_date": {
+         "type": "string"
+        },
+        "is_from_half_day": {
+         "type": "boolean"
+        },
+        "is_to_half_day": {
+         "type": "boolean"
+        },
+        "half_day_period": {
+         "anyOf": [
+          {
+           "type": "string",
+           "enum": [
+            "morning",
+            "afternoon"
+           ]
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "amount": {
+         "type": "number"
+        },
+        "unit": {
+         "type": "string"
+        },
+        "as_delegate": {
+         "type": "boolean"
+        },
+        "team_clashes": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "name": {
+            "type": "string"
+           },
+           "start_date": {
+            "type": "string"
+           },
+           "end_date": {
+            "type": "string"
+           },
+           "waiting": {
+            "type": "boolean"
+           }
+          },
+          "required": [
+           "name",
+           "start_date",
+           "end_date"
+          ],
+          "additionalProperties": false
+         },
+         "description": "Only people whose time off the user can see."
+        },
+        "team_clashes_total": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 9007199254740991
+        },
+        "over_limit": {
+         "anyOf": [
+          {
+           "type": "object",
+           "properties": {
+            "message": {
+             "type": "string"
+            },
+            "department": {
+             "type": "string",
+             "description": "The department, 'Whole company' or 'Two people who cover for each other'."
+            },
+            "team_size": {
+             "type": "integer",
+             "minimum": 0,
+             "maximum": 9007199254740991
+            },
+            "most_off": {
+             "type": "integer",
+             "minimum": 1,
+             "maximum": 9007199254740991
+            },
+            "limit": {
+             "type": "integer",
+             "minimum": 1,
+             "maximum": 9007199254740991
+            },
+            "blocks": {
+             "type": "boolean"
+            },
+            "dates": {
+             "type": "array",
+             "items": {
+              "type": "string"
+             }
+            }
+           },
+           "required": [
+            "message",
+            "department",
+            "team_size",
+            "most_off",
+            "limit",
+            "blocks",
+            "dates"
+           ],
+           "additionalProperties": false
+          },
+          {
+           "type": "null"
+          }
+         ],
+         "description": "null when within the limit, or when not_checked names it."
+        },
+        "certificate_warnings": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "policy_notes": {
+         "anyOf": [
+          {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "kind": {
+              "type": "string",
+              "enum": [
+               "short_notice",
+               "during_probation",
+               "payroll_sent"
+              ]
+             },
+             "message": {
+              "type": "string"
+             }
+            },
+            "required": [
+             "kind",
+             "message"
+            ],
+            "additionalProperties": false
+           }
+          },
+          {
+           "type": "null"
+          }
+         ],
+         "description": "null when not checked, never none."
+        },
+        "not_checked": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "enum": [
+           "over_limit",
+           "certificate_warnings",
+           "policy_notes"
+          ]
+         },
+         "description": "Checks that couldn't be made. Tell the user to check them in HollyHR."
+        },
+        "balance": {
+         "type": "object",
+         "properties": {
+          "status": {
+           "type": "string",
+           "enum": [
+            "ok",
+            "unlimited",
+            "not_tracked",
+            "not_shown",
+            "irregular_hours",
+            "uncounted_year",
+            "unconfirmed",
+            "unavailable"
+           ]
+          },
+          "covers_request": {
+           "type": [
+            "boolean",
+            "null"
+           ]
+          },
+          "remaining_after_request": {
+           "type": [
+            "number",
+            "null"
+           ]
+          },
+          "unit": {
+           "anyOf": [
+            {
+             "type": "string",
+             "enum": [
+              "days",
+              "hours"
+             ]
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "leave_year": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "years": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "leave_year": {
+              "type": "string"
+             },
+             "used": {
+              "type": "number"
+             },
+             "remaining_after_request": {
+              "type": "number"
+             },
+             "covers_request": {
+              "type": "boolean"
+             }
+            },
+            "required": [
+             "leave_year",
+             "remaining_after_request",
+             "covers_request"
+            ],
+            "additionalProperties": false
+           }
+          }
+         },
+         "required": [
+          "status",
+          "covers_request",
+          "remaining_after_request",
+          "unit",
+          "leave_year"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "required": [
+        "id",
+        "requester_name",
+        "type",
+        "start_date",
+        "end_date",
+        "is_from_half_day",
+        "is_to_half_day",
+        "half_day_period",
+        "amount",
+        "unit",
+        "as_delegate",
+        "team_clashes",
+        "team_clashes_total",
+        "over_limit",
+        "policy_notes",
+        "not_checked",
+        "balance"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "requests"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+   }
+  },
+  {
+   "name": "decide_time_off_request",
+   "title": "Decide Time Off Request",
+   "description": "Use this to approve or decline a request from list_time_off_to_decide, sent to the user as someone's manager, chosen approver or delegate. HR decisions outside the user's team are made in HollyHR. Acts as the person who connected this AI app, with exactly what they can do in HollyHR. The first call saves nothing. Show the user approval_required.approved_change verbatim and ask to proceed. Only if the user agrees, repeat the same call with identical arguments plus exact copies of confirmation_token and approved_change.",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "time_off_id": {
+      "type": "string",
+      "description": "A request's id (tof_…), from list_my_time_off or list_time_off_to_decide."
+     },
+     "decision": {
+      "type": "string",
+      "enum": [
+       "approve",
+       "decline"
+      ],
+      "description": "approve or decline, as the user decided."
+     },
+     "note": {
+      "description": "Decline only: a note for the person who asked.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+     },
+     "confirmation_token": {
+      "description": "On confirmation only, copy approval_required.confirmation_token exactly. Single-use change reference, never a password.",
+      "type": "string",
+      "pattern": "^apr_[0-9a-z]{16}$"
+     },
+     "approved_change": {
+      "description": "On confirmation only, copy approval_required.approved_change exactly after user approval.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8000
+     }
+    },
+    "required": [
+     "time_off_id",
+     "decision"
+    ],
+    "additionalProperties": false
+   },
+   "outputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "result": {
+      "description": "Present once the change is saved.",
+      "type": "object",
+      "properties": {
+       "operation": {
+        "type": "string",
+        "enum": [
+         "create",
+         "update",
+         "cancel",
+         "approve",
+         "decline"
+        ]
+       },
+       "title": {
+        "type": "string"
+       },
+       "message": {
+        "type": "string"
+       },
+       "time_off_id": {
+        "type": "string"
+       },
+       "already_done": {
+        "type": "boolean"
+       }
+      },
+      "required": [
+       "operation",
+       "title",
+       "message",
+       "time_off_id",
+       "already_done"
+      ],
+      "additionalProperties": false
+     },
+     "approval_required": {
+      "description": "Present when the change still needs the user's approval; data is then absent and nothing was saved.",
+      "type": "object",
+      "properties": {
+       "saved": {
+        "type": "boolean",
+        "const": false,
+        "description": "Always false: nothing has been saved yet."
+       },
+       "approved_change": {
+        "type": "string",
+        "description": "The exact change, in words. Show it to the user word for word before confirming."
+       },
+       "confirmation_token": {
+        "type": "string",
+        "description": "A one-time reference to the change prepared above, not a password or access credential: it can only save this exact change, once, within 10 minutes."
+       },
+       "expires_at": {
+        "type": "string",
+        "description": "When confirmation_token expires, ISO 8601."
+       },
+       "reason_required": {
+        "type": "boolean",
+        "description": "True when the confirming call must include a reason from the user."
+       },
+       "next_step": {
+        "type": "string",
+        "description": "What to do next."
+       }
+      },
+      "required": [
+       "saved",
+       "approved_change",
+       "confirmation_token",
+       "expires_at",
+       "reason_required",
+       "next_step"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "additionalProperties": false
+   },
+   "annotations": {
+    "readOnlyHint": false,
+    "destructiveHint": false,
+    "idempotentHint": false,
+    "openWorldHint": false
+   }
+  },
+  {
+   "name": "get_payroll_readiness_summary",
+   "title": "Get Payroll Readiness Summary",
+   "description": "Get a safe, value-free monthly payroll-readiness summary for a bounded pay period (defaults to the current calendar month; accepts YYYY-MM or custom from_date/to_date up to 93 days): counts and names of starters and leavers in the period, combined unpaid and sickness absence day/hour counts in the period (always masked as 'Absence' with no reasons or leave types), boolean readiness flags across today's active staff and period starters (missing pay setup, bank details, NI/tax ID, starter checklist, date of birth, home address), and a direct link to the HollyHR Payroll pack (which also checks staff ID, gender, and contracted hours). Never returns salary, pay rate, bonus, bank account, sort code, NI number, tax code, or sickness reason values. Requires payroll export access (System admin or Payroll extra role on OAuth; payroll_exports:read and people:read on API keys).",
+   "inputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "month": {
+      "description": "Optional calendar month to check in YYYY-MM format (for example '2026-12'). Omit month, from_date, and to_date to check the current month.",
+      "type": "string",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+     },
+     "from_date": {
+      "description": "Optional inclusive pay-period start date (YYYY-MM-DD). Must be paired with to_date (at most 93 days) and cannot be combined with month.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "to_date": {
+      "description": "Optional inclusive pay-period end date (YYYY-MM-DD). Must be paired with from_date (at most 93 days) and cannot be combined with month.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "limit": {
+      "default": 50,
+      "description": "Maximum items to return per section, 1 to 100. Default 50.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+     }
+    },
+    "additionalProperties": false
+   },
+   "outputSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "period": {
+      "type": "object",
+      "properties": {
+       "from_date": {
+        "type": "string"
+       },
+       "to_date": {
+        "type": "string"
+       },
+       "pay_period_month": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "from_date",
+       "to_date",
+       "pay_period_month"
+      ],
+      "additionalProperties": false
+     },
+     "ready": {
+      "type": "boolean"
+     },
+     "message": {
+      "type": "string"
+     },
+     "payroll_pack_link": {
+      "type": "string"
+     },
+     "active_people_count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+     },
+     "people_without_start_date_count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+     },
+     "starters": {
+      "type": "object",
+      "properties": {
+       "total": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "truncated": {
+        "type": "boolean"
+       },
+       "items": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "person_id": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "name": {
+           "type": "string"
+          },
+          "start_date": {
+           "type": "string"
+          },
+          "department": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "missing_pay": {
+           "type": "boolean"
+          },
+          "missing_bank_details": {
+           "type": "boolean"
+          },
+          "missing_ni_or_tax_id": {
+           "type": "boolean"
+          },
+          "missing_starter_checklist": {
+           "type": "boolean"
+          },
+          "missing_date_of_birth": {
+           "type": "boolean"
+          },
+          "missing_home_address": {
+           "type": "boolean"
+          }
+         },
+         "required": [
+          "person_id",
+          "name",
+          "start_date",
+          "department",
+          "missing_pay",
+          "missing_bank_details",
+          "missing_ni_or_tax_id",
+          "missing_starter_checklist",
+          "missing_date_of_birth",
+          "missing_home_address"
+         ],
+         "additionalProperties": false
+        }
+       }
+      },
+      "required": [
+       "total",
+       "truncated",
+       "items"
+      ],
+      "additionalProperties": false
+     },
+     "leavers": {
+      "type": "object",
+      "properties": {
+       "total": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "truncated": {
+        "type": "boolean"
+       },
+       "items": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "person_id": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "name": {
+           "type": "string"
+          },
+          "end_date": {
+           "type": "string"
+          },
+          "department": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         },
+         "required": [
+          "person_id",
+          "name",
+          "end_date",
+          "department"
+         ],
+         "additionalProperties": false
+        }
+       }
+      },
+      "required": [
+       "total",
+       "truncated",
+       "items"
+      ],
+      "additionalProperties": false
+     },
+     "absences": {
+      "type": "object",
+      "properties": {
+       "total_people": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "total_records": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "total_days": {
+        "type": "number",
+        "minimum": 0
+       },
+       "total_hours": {
+        "type": "number",
+        "minimum": 0
+       },
+       "truncated": {
+        "type": "boolean"
+       },
+       "items": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "person_id": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "name": {
+           "type": "string"
+          },
+          "label": {
+           "type": "string",
+           "const": "Absence"
+          },
+          "days_in_period": {
+           "type": "number",
+           "minimum": 0
+          },
+          "hours_in_period": {
+           "type": "number",
+           "minimum": 0
+          },
+          "absence_count": {
+           "type": "integer",
+           "minimum": 1,
+           "maximum": 9007199254740991
+          }
+         },
+         "required": [
+          "person_id",
+          "name",
+          "label",
+          "days_in_period",
+          "hours_in_period",
+          "absence_count"
+         ],
+         "additionalProperties": false
+        }
+       }
+      },
+      "required": [
+       "total_people",
+       "total_records",
+       "total_days",
+       "total_hours",
+       "truncated",
+       "items"
+      ],
+      "additionalProperties": false
+     },
+     "readiness_gaps": {
+      "type": "object",
+      "properties": {
+       "total_people_with_gaps": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+       },
+       "counts": {
+        "type": "object",
+        "properties": {
+         "missing_pay": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+         },
+         "missing_bank_details": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+         },
+         "missing_ni_or_tax_id": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+         },
+         "missing_starter_checklist": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+         },
+         "missing_date_of_birth": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+         },
+         "missing_home_address": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+         }
+        },
+        "required": [
+         "missing_pay",
+         "missing_bank_details",
+         "missing_ni_or_tax_id",
+         "missing_starter_checklist",
+         "missing_date_of_birth",
+         "missing_home_address"
+        ],
+        "additionalProperties": false
+       },
+       "truncated": {
+        "type": "boolean"
+       },
+       "items": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "person_id": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "name": {
+           "type": "string"
+          },
+          "is_starter": {
+           "type": "boolean"
+          },
+          "missing_pay": {
+           "type": "boolean"
+          },
+          "missing_bank_details": {
+           "type": "boolean"
+          },
+          "missing_ni_or_tax_id": {
+           "type": "boolean"
+          },
+          "missing_starter_checklist": {
+           "type": "boolean"
+          },
+          "missing_date_of_birth": {
+           "type": "boolean"
+          },
+          "missing_home_address": {
+           "type": "boolean"
+          }
+         },
+         "required": [
+          "person_id",
+          "name",
+          "is_starter",
+          "missing_pay",
+          "missing_bank_details",
+          "missing_ni_or_tax_id",
+          "missing_starter_checklist",
+          "missing_date_of_birth",
+          "missing_home_address"
+         ],
+         "additionalProperties": false
+        }
+       }
+      },
+      "required": [
+       "total_people_with_gaps",
+       "counts",
+       "truncated",
+       "items"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "required": [
+     "period",
+     "ready",
+     "message",
+     "payroll_pack_link",
+     "active_people_count",
+     "people_without_start_date_count",
+     "starters",
+     "leavers",
+     "absences",
+     "readiness_gaps"
+    ],
+    "additionalProperties": false
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": false
+   }
+  }
+ ]
+}

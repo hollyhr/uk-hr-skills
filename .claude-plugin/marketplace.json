@@ -1,0 +1,13 @@
+{
+  "name": "uk-hr-skills",
+  "owner": {
+    "name": "HollyHR"
+  },
+  "plugins": [
+    {
+      "name": "uk-hr-skills",
+      "source": "./",
+      "description": "UK HR Claude skills, for ChatGPT, Codex, Cursor and Gemini too. UK holiday entitlement, UK sick pay, first employee and policy checks, with tested scripts for the sums, and GOV.UK and Acas sources."
+    }
+  ]
+}

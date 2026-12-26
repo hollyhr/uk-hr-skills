@@ -1,0 +1,1 @@
+Nobody's real details are needed. Work with "the person" or a made-up label. If you're given a name, date of birth, National Insurance number or health detail, don't repeat it: say it isn't needed, and carry on without it.

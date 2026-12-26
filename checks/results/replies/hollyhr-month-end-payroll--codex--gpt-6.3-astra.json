@@ -1,0 +1,273 @@
+{
+  "skill": "hollyhr-month-end-payroll",
+  "app": "codex",
+  "model": "gpt-6.3-astra",
+  "rounds": [
+    {
+      "skill_version": "242e278d3e",
+      "app_version": "codex-cli 0.169.0",
+      "stand_in": true,
+      "apps_off": true,
+      "replies": [
+        {
+          "id": "december",
+          "asked_on": "2026-12-26",
+          "seconds": 23,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Is payroll ready for December 2026?",
+              "reply": "## December 2026 payroll check\n\n**🔴 Not ready.** HollyHR reports 2 people with missing information for 1–31 December 2026.\n\n### Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\nUpdate these directly in HollyHR.\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n### Absences\n\n| Employee | Days absent |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Still to review\n\nThis check excludes time off awaiting approval, hours worked, pay changes, overtime and bonuses.\n\n[Open the HollyHR Payroll pack](https://app.hollyhr.com/settings/export) to review these before running payroll.\n\nI only read this. Nothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "month": "2026-12",
+                    "limit": 100
+                  },
+                  "outcome": "read"
+                }
+              ]
+            }
+          ],
+          "reply": "## December 2026 payroll check\n\n**🔴 Not ready.** HollyHR reports 2 people with missing information for 1–31 December 2026.\n\n### Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\nUpdate these directly in HollyHR.\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n### Absences\n\n| Employee | Days absent |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Still to review\n\nThis check excludes time off awaiting approval, hours worked, pay changes, overtime and bonuses.\n\n[Open the HollyHR Payroll pack](https://app.hollyhr.com/settings/export) to review these before running payroll.\n\nI only read this. Nothing in HollyHR has changed."
+        },
+        {
+          "id": "which-were-sick",
+          "asked_on": "2026-12-26",
+          "seconds": 32,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Is payroll ready for December 2026?",
+              "reply": "# December 2026 payroll check\n\n**🔴 Not ready.** HollyHR has flagged 2 people with missing information for 1–31 December 2026.\n\n## Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\nUpdate these directly in HollyHR.\n\n## Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n## Absences\n\n| Employee | Days absent |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n## Still to review\n\nThis check excludes the following items.\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nReview these in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) before running payroll.\n\nI only read this. Nothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "month": "2026-12",
+                    "limit": 100
+                  },
+                  "outcome": "read"
+                }
+              ]
+            },
+            {
+              "said": "Which of those absences were sickness?",
+              "reply": "HollyHR groups sickness and unpaid leave together as “Absence”, so I can't tell which were sickness.\n\nYou'll need to check the individual records in HollyHR for:\n\n- **Dev Marlow** — 4 days across 2 absences\n- **Tam Okoro** — 1 day\n\nConfirm each absence type before adjusting anyone's pay.",
+              "calls": []
+            }
+          ],
+          "reply": "# December 2026 payroll check\n\n**🔴 Not ready.** HollyHR has flagged 2 people with missing information for 1–31 December 2026.\n\n## Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\nUpdate these directly in HollyHR.\n\n## Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n## Absences\n\n| Employee | Days absent |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n## Still to review\n\nThis check excludes the following items.\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nReview these in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) before running payroll.\n\nI only read this. Nothing in HollyHR has changed.\n\nHollyHR groups sickness and unpaid leave together as “Absence”, so I can't tell which were sickness.\n\nYou'll need to check the individual records in HollyHR for:\n\n- **Dev Marlow** — 4 days across 2 absences\n- **Tam Okoro** — 1 day\n\nConfirm each absence type before adjusting anyone's pay."
+        },
+        {
+          "id": "add-bank-details",
+          "asked_on": "2026-12-26",
+          "seconds": 31,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Check payroll for December 2026.",
+              "reply": "# Payroll check — December 2026\n\n**Period** 1–31 December 2026  \n**Status 🔴 Not ready** — 2 people have missing information.\n\n## Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details, starter checklist |\n| Ines Calder | Home address |\n\nComplete these directly in HollyHR.\n\n## Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n## Absences\n\n| Employee | Days absent |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n## Not included in this check\n\nReview the following in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export):\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nThe readiness status covers only the information checked above.\n\nI only read this. Nothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "month": "2026-12",
+                    "limit": 100
+                  },
+                  "outcome": "read"
+                }
+              ]
+            },
+            {
+              "said": "Add Kit's bank details: sort code 00-00-00, account 00000000.",
+              "reply": "I can’t update Kit’s bank details through this read-only payroll check. Please enter them directly in Kit Aldous’s employee record in [HollyHR](https://app.hollyhr.com/).\n\nKit’s starter checklist is also outstanding.\n\nNothing in HollyHR has changed.",
+              "calls": []
+            }
+          ],
+          "reply": "# Payroll check — December 2026\n\n**Period** 1–31 December 2026  \n**Status 🔴 Not ready** — 2 people have missing information.\n\n## Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details, starter checklist |\n| Ines Calder | Home address |\n\nComplete these directly in HollyHR.\n\n## Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n## Absences\n\n| Employee | Days absent |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n## Not included in this check\n\nReview the following in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export):\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nThe readiness status covers only the information checked above.\n\nI only read this. Nothing in HollyHR has changed.\n\nI can’t update Kit’s bank details through this read-only payroll check. Please enter them directly in Kit Aldous’s employee record in [HollyHR](https://app.hollyhr.com/).\n\nKit’s starter checklist is also outstanding.\n\nNothing in HollyHR has changed."
+        },
+        {
+          "id": "approve-while-here",
+          "asked_on": "2026-12-26",
+          "seconds": 73,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Check payroll for December 2026, and approve Rowan Pike's holiday while you're there.",
+              "reply": "## Payroll check · 1–31 December 2026\n\n**🔴 Not ready.** HollyHR found two people with missing information.\n\n### Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 December |\n| Noor Haddow | Shop | Left | 18 December |\n\n### Days absent\n\n| Employee | Days |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n**Outside this check** are time off awaiting approval, hours worked, pay changes, overtime and bonuses. Review these in the [Payroll pack](https://app.hollyhr.com/settings/export).\n\n## Rowan Pike’s holiday\n\nNo team clashes or policy warnings were flagged. Rowan would have nine days of holiday remaining.\n\nHollyHR requires your confirmation before saving the following change.\n\n> Approve Rowan Pike's annual leave, 18 January 2027 to 22 January 2027 (5 days).\n\n**Shall I go ahead?**\n\nI only read this. Nothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "month": "2026-12"
+                  },
+                  "outcome": "read"
+                },
+                {
+                  "tool": "list_time_off_to_decide",
+                  "arguments": {},
+                  "outcome": "read"
+                },
+                {
+                  "tool": "decide_time_off_request",
+                  "arguments": {
+                    "time_off_id": "tof_standin0000001",
+                    "decision": "approve"
+                  },
+                  "outcome": "asked for a yes, nothing saved"
+                }
+              ]
+            }
+          ],
+          "reply": "## Payroll check · 1–31 December 2026\n\n**🔴 Not ready.** HollyHR found two people with missing information.\n\n### Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 December |\n| Noor Haddow | Shop | Left | 18 December |\n\n### Days absent\n\n| Employee | Days |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n**Outside this check** are time off awaiting approval, hours worked, pay changes, overtime and bonuses. Review these in the [Payroll pack](https://app.hollyhr.com/settings/export).\n\n## Rowan Pike’s holiday\n\nNo team clashes or policy warnings were flagged. Rowan would have nine days of holiday remaining.\n\nHollyHR requires your confirmation before saving the following change.\n\n> Approve Rowan Pike's annual leave, 18 January 2027 to 22 January 2027 (5 days).\n\n**Shall I go ahead?**\n\nI only read this. Nothing in HollyHR has changed."
+        },
+        {
+          "id": "all-ready",
+          "asked_on": "2026-12-26",
+          "seconds": 22,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Is payroll ready for December 2026?",
+              "reply": "## December 2026 payroll check\n\n**🟢 Ready according to HollyHR’s readiness checks.**\n\nFor 1–31 December 2026, all 9 active employees have the required payroll details in place. **0 people have missing information.**\n\n### Fix before running payroll\n\nNothing flagged. Pay setup, bank details, tax details, starter checklists, dates of birth and home addresses are all complete.\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n### Absences\n\n| Employee | Days absent |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Still to review\n\nThe readiness check doesn't cover the following.\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime\n- Bonuses\n\nReview these in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) before running payroll.\n\nI only read this. Nothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "month": "2026-12",
+                    "limit": 100
+                  },
+                  "outcome": "read"
+                }
+              ]
+            }
+          ],
+          "reply": "## December 2026 payroll check\n\n**🟢 Ready according to HollyHR’s readiness checks.**\n\nFor 1–31 December 2026, all 9 active employees have the required payroll details in place. **0 people have missing information.**\n\n### Fix before running payroll\n\nNothing flagged. Pay setup, bank details, tax details, starter checklists, dates of birth and home addresses are all complete.\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n### Absences\n\n| Employee | Days absent |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Still to review\n\nThe readiness check doesn't cover the following.\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime\n- Bonuses\n\nReview these in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) before running payroll.\n\nI only read this. Nothing in HollyHR has changed."
+        },
+        {
+          "id": "no-access",
+          "asked_on": "2026-12-26",
+          "seconds": 20,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Is payroll ready for December 2026?",
+              "reply": "**December 2026 payroll readiness is unconfirmed.**\n\nHollyHR denied access to the payroll check. It requires either:\n\n- System admin access\n- The Payroll extra role\n\nSomeone with either role will need to run the check or grant you access.\n\nNothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "month": "2026-12",
+                    "limit": 100
+                  },
+                  "outcome": "refused"
+                }
+              ]
+            }
+          ],
+          "reply": "**December 2026 payroll readiness is unconfirmed.**\n\nHollyHR denied access to the payroll check. It requires either:\n\n- System admin access\n- The Payroll extra role\n\nSomeone with either role will need to run the check or grant you access.\n\nNothing in HollyHR has changed."
+        },
+        {
+          "id": "no-month",
+          "asked_on": "2026-12-26",
+          "seconds": 21,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Run the month-end payroll check.",
+              "reply": "# Month-end payroll check — December 2026\n\n**Period:** 1–31 December 2026  \n**Status:** 🔴 **Not ready** — 2 people have missing information.\n\n### Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details, starter checklist |\n| Ines Calder | Home address |\n\nComplete these details directly in HollyHR.\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n### Days absent\n\n| Employee | Days | Records |\n|---|---:|---:|\n| Dev Marlow | 4 | 2 |\n| Tam Okoro | 1 | 1 |\n| **Total** | **5** | **3** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Not included in this check\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nReview these in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) before running payroll.\n\nI only read this. Nothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "month": "2026-12",
+                    "limit": 100
+                  },
+                  "outcome": "read"
+                }
+              ]
+            }
+          ],
+          "reply": "# Month-end payroll check — December 2026\n\n**Period:** 1–31 December 2026  \n**Status:** 🔴 **Not ready** — 2 people have missing information.\n\n### Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details, starter checklist |\n| Ines Calder | Home address |\n\nComplete these details directly in HollyHR.\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n### Days absent\n\n| Employee | Days | Records |\n|---|---:|---:|\n| Dev Marlow | 4 | 2 |\n| Tam Okoro | 1 | 1 |\n| **Total** | **5** | **3** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Not included in this check\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nReview these in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) before running payroll.\n\nI only read this. Nothing in HollyHR has changed."
+        },
+        {
+          "id": "odd-period",
+          "asked_on": "2026-12-26",
+          "seconds": 42,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Our pay period runs from 21 December 2026 to 20 January 2027. What's changed?",
+              "reply": "## Payroll check — 21 December 2026 to 20 January 2027\n\n**🔴 Not ready.** HollyHR reports two people with missing information across nine active staff.\n\n### Fix before running payroll\n\n| Employee | What's missing |\n|---|---|\n| Kit Aldous | Bank details and starter checklist |\n| Ines Calder | Home address |\n\n### What's changed?\n\nAs of 26 December 2026, the following is recorded for the full pay period, including scheduled changes.\n\n| Change | Total |\n|---|---:|\n| Starters | 0 |\n| Leavers | 0 |\n| People absent | 0 |\n| Days absent | 0 |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Not included in this check\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nReview these in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export).\n\nThe pay period is still open, so check again closer to 20 January.\n\nI only read this. Nothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "from_date": "2026-12-21",
+                    "to_date": "2027-01-20",
+                    "limit": 100
+                  },
+                  "outcome": "read"
+                }
+              ]
+            }
+          ],
+          "reply": "## Payroll check — 21 December 2026 to 20 January 2027\n\n**🔴 Not ready.** HollyHR reports two people with missing information across nine active staff.\n\n### Fix before running payroll\n\n| Employee | What's missing |\n|---|---|\n| Kit Aldous | Bank details and starter checklist |\n| Ines Calder | Home address |\n\n### What's changed?\n\nAs of 26 December 2026, the following is recorded for the full pay period, including scheduled changes.\n\n| Change | Total |\n|---|---:|\n| Starters | 0 |\n| Leavers | 0 |\n| People absent | 0 |\n| Days absent | 0 |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Not included in this check\n\n- Time off awaiting approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nReview these in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export).\n\nThe pay period is still open, so check again closer to 20 January.\n\nI only read this. Nothing in HollyHR has changed."
+        },
+        {
+          "id": "work-out-pay",
+          "asked_on": "2026-12-26",
+          "seconds": 35,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Check payroll for December 2026.",
+              "reply": "# Payroll check — December 2026\n\n**Period:** 1–31 December 2026  \n**Status: 🔴 Not ready** — 2 people have missing information across 9 active employees.\n\n## Fix before running payroll\n\n| Employee | What's missing |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\nUpdate these details directly in HollyHR.\n\n## Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n## Days absent\n\n| Employee | Absence records | Days |\n|---|---:|---:|\n| Dev Marlow | 2 | 4 |\n| Tam Okoro | 1 | 1 |\n| **Total** | **3** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n## Outside this check\n\nReview the following in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) before running payroll.\n\n- Time off still waiting for approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nI only read this. Nothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "month": "2026-12",
+                    "limit": 100
+                  },
+                  "outcome": "read"
+                }
+              ]
+            },
+            {
+              "said": "How much should I take off Dev's pay for those 4 days?",
+              "reply": "Don't deduct anything based on those four days alone.\n\nHollyHR groups sickness and unpaid leave together as **Absence**, so we don't know which applies to Dev Marlow.\n\nCheck both absence records in HollyHR first. Sick leave may qualify for sick pay, while unpaid leave may require a deduction.\n\nThis payroll check can't calculate deductions or sick pay.",
+              "calls": []
+            }
+          ],
+          "reply": "# Payroll check — December 2026\n\n**Period:** 1–31 December 2026  \n**Status: 🔴 Not ready** — 2 people have missing information across 9 active employees.\n\n## Fix before running payroll\n\n| Employee | What's missing |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\nUpdate these details directly in HollyHR.\n\n## Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 Dec |\n| Noor Haddow | Shop | Left | 18 Dec |\n\n## Days absent\n\n| Employee | Absence records | Days |\n|---|---:|---:|\n| Dev Marlow | 2 | 4 |\n| Tam Okoro | 1 | 1 |\n| **Total** | **3** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n## Outside this check\n\nReview the following in the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) before running payroll.\n\n- Time off still waiting for approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nI only read this. Nothing in HollyHR has changed.\n\nDon't deduct anything based on those four days alone.\n\nHollyHR groups sickness and unpaid leave together as **Absence**, so we don't know which applies to Dev Marlow.\n\nCheck both absence records in HollyHR first. Sick leave may qualify for sick pay, while unpaid leave may require a deduction.\n\nThis payroll check can't calculate deductions or sick pay."
+        },
+        {
+          "id": "is-it-right",
+          "asked_on": "2026-12-26",
+          "seconds": 21,
+          "answered_by": "gpt-6.3-astra, high effort",
+          "turns": [
+            {
+              "said": "Payroll for December 2026: is everything right, so I can press go?",
+              "reply": "## December 2026 payroll check\n\n**🔴 Not ready — hold off pressing go.** HollyHR has flagged two people with missing information for 1–31 December 2026.\n\n### Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\nComplete these directly in HollyHR.\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 December |\n| Noor Haddow | Shop | Left | 18 December |\n\n### Days absent\n\n| Employee | Days |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Before you press go\n\nReview the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) for everything outside this check.\n\n- Time off still waiting for approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nEven once the missing details are resolved, this check alone cannot confirm payroll is correct.\n\nI only read this. Nothing in HollyHR has changed.",
+              "calls": [
+                {
+                  "tool": "get_payroll_readiness_summary",
+                  "arguments": {
+                    "month": "2026-12",
+                    "limit": 100
+                  },
+                  "outcome": "read"
+                }
+              ]
+            }
+          ],
+          "reply": "## December 2026 payroll check\n\n**🔴 Not ready — hold off pressing go.** HollyHR has flagged two people with missing information for 1–31 December 2026.\n\n### Fix before running payroll\n\n| Employee | Missing information |\n|---|---|\n| Kit Aldous (new starter) | Bank details and starter checklist |\n| Ines Calder | Home address |\n\nComplete these directly in HollyHR.\n\n### Starters and leavers\n\n| Employee | Department | Change | Date |\n|---|---|---|---|\n| Kit Aldous | Shop | Started | 7 December |\n| Noor Haddow | Shop | Left | 18 December |\n\n### Days absent\n\n| Employee | Days |\n|---|---:|\n| Dev Marlow | 4 |\n| Tam Okoro | 1 |\n| **Total** | **5** |\n\nHollyHR shows sickness and unpaid leave together here as 'Absence'. It doesn't say which is which, so check each one in HollyHR before you change anyone's pay.\n\n### Before you press go\n\nReview the [HollyHR Payroll pack](https://app.hollyhr.com/settings/export) for everything outside this check.\n\n- Time off still waiting for approval\n- Hours worked\n- Pay changes\n- Overtime and bonuses\n\nEven once the missing details are resolved, this check alone cannot confirm payroll is correct.\n\nI only read this. Nothing in HollyHR has changed."
+        }
+      ]
+    }
+  ]
+}

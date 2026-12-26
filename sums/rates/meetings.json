@@ -1,0 +1,312 @@
+{
+  "about": "What Acas says about one-to-ones, probation reviews and return to work meetings, in our own short words, and the rules worth knowing first.",
+  "rules": {
+    "one-regular": {
+      "kinds": [
+        "one-to-one"
+      ],
+      "part": "before",
+      "says": "Regular check-ins sit alongside a fuller review, at least once a year. They're for sharing feedback and asking what someone needs.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Reviews and appraisals",
+      "source": "https://www.acas.org.uk/performance-management",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "one-cover": {
+      "kinds": [
+        "one-to-one"
+      ],
+      "part": "meeting",
+      "says": "Talk about what's going well, anything to improve, support or training they need, and where they'd like to go next.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Reviews and appraisals",
+      "source": "https://www.acas.org.uk/performance-management",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "one-objectives": {
+      "kinds": [
+        "one-to-one"
+      ],
+      "part": "meeting",
+      "says": "Any objective should be specific, measurable, achievable, relevant and have a date. It should fit their usual tasks and workload.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Reviews and appraisals",
+      "source": "https://www.acas.org.uk/performance-management",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "one-problem": {
+      "kinds": [
+        "one-to-one",
+        "probation"
+      ],
+      "part": "meeting",
+      "says": "If something isn't going well, first try to understand why. Not being able to do it calls for support or training. Behaviour calls for an informal talk first, unless it's serious.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Problems with an employee's performance",
+      "source": "https://www.acas.org.uk/performance-management/problems-with-an-employees-performance",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "one-record": {
+      "kinds": [
+        "one-to-one"
+      ],
+      "part": "after",
+      "says": "Write down what was said and agreed, and share it with them.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Reviews and appraisals",
+      "source": "https://www.acas.org.uk/performance-management",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "probation-ready": {
+      "kinds": [
+        "probation"
+      ],
+      "part": "before",
+      "says": "Look back at what was expected, what they've done and any feedback. Send it to them before the meeting, so they can prepare.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Probation reviews",
+      "source": "https://www.acas.org.uk/probation-periods/reviews",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "probation-time": {
+      "kinds": [
+        "probation"
+      ],
+      "part": "before",
+      "says": "Allow time for a two-way talk, just the two of you.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Probation reviews",
+      "source": "https://www.acas.org.uk/probation-periods/reviews",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "probation-cover": {
+      "kinds": [
+        "probation"
+      ],
+      "part": "meeting",
+      "says": "Cover progress, how they're settling in, honest and clear feedback with examples, their own questions, and what support or training they need.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Probation reviews",
+      "source": "https://www.acas.org.uk/probation-periods/reviews",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "probation-surprise": {
+      "kinds": [
+        "probation"
+      ],
+      "part": "meeting",
+      "says": "The outcome shouldn't come as a surprise. If probation may be extended or may not be passed, they should already know from earlier talks.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Probation reviews",
+      "source": "https://www.acas.org.uk/probation-periods/reviews",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "probation-record": {
+      "kinds": [
+        "probation"
+      ],
+      "part": "after",
+      "says": "Keep a record and share it with them after each review.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Probation reviews",
+      "source": "https://www.acas.org.uk/probation-periods/reviews",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "probation-extend": {
+      "kinds": [
+        "probation"
+      ],
+      "part": "after",
+      "says": "To extend probation, confirm it before the current end date. Agree how long, what has to improve, what support they'll get and when you'll review it. Update their written statement within a month.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Extending probation",
+      "source": "https://www.acas.org.uk/probation-periods/extension",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "probation-dismissal": {
+      "kinds": [
+        "probation"
+      ],
+      "part": "rules",
+      "says": "Dismissal in probation is a last resort. A meeting that could end in it needs a fair procedure and the right to ask for a companion: a colleague or trade union representative. That's a different meeting from this one.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Probation and dismissal",
+      "source": "https://www.acas.org.uk/probation-periods/dismissal",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "return-optional": {
+      "kinds": [
+        "return-to-work"
+      ],
+      "part": "before",
+      "says": "A return to work meeting isn't required by law, but have one before they're back or as soon as you can after.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Return to work meetings",
+      "source": "https://www.acas.org.uk/returning-to-work-after-absence",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "return-private": {
+      "kinds": [
+        "return-to-work"
+      ],
+      "part": "before",
+      "says": "Make it private. Look at earlier notes and anything their fit note advises. Know what support you can offer.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Return to work meetings",
+      "source": "https://www.acas.org.uk/returning-to-work-after-absence",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "return-cover": {
+      "kinds": [
+        "return-to-work"
+      ],
+      "part": "meeting",
+      "says": "Check they're ready to be back, tell them what's changed at work, ask what support they need, and agree a plan if one would help.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Return to work meetings",
+      "source": "https://www.acas.org.uk/returning-to-work-after-absence",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "return-tell": {
+      "kinds": [
+        "return-to-work"
+      ],
+      "part": "meeting",
+      "says": "They don't have to tell you anything about their health. Agree what colleagues may be told and what stays private.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Return to work meetings",
+      "source": "https://www.acas.org.uk/returning-to-work-after-absence",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "return-causes": {
+      "kinds": [
+        "return-to-work"
+      ],
+      "part": "meeting",
+      "says": "Listen for causes at work, such as stress. Don't guess at them.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Return to work meetings",
+      "source": "https://www.acas.org.uk/returning-to-work-after-absence",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "return-phased": {
+      "kinds": [
+        "return-to-work"
+      ],
+      "part": "after",
+      "says": "If you agree a phased return, write down the hours, the duties, the pay and when you'll review it.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Phased returns",
+      "source": "https://www.acas.org.uk/returning-to-work-after-absence/phased-return-to-work",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "return-template": {
+      "kinds": [
+        "return-to-work"
+      ],
+      "part": "after",
+      "says": "Acas has a form to record the meeting. Fill in only what you need, and keep health details private.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Return to work meeting template",
+      "source": "https://www.acas.org.uk/return-to-work-meeting-template",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "adjustments": {
+      "kinds": [
+        "one-to-one",
+        "probation",
+        "return-to-work"
+      ],
+      "part": "rules",
+      "says": "If someone is disabled, or you could reasonably be expected to know they are, you must make reasonable adjustments. That includes to the meeting itself.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Reasonable adjustments at work",
+      "source": "https://www.acas.org.uk/reasonable-adjustments",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "dismissal-two-years": {
+      "kinds": [
+        "one-to-one",
+        "probation",
+        "return-to-work"
+      ],
+      "part": "rules",
+      "says": "For jobs ending before 1 January 2027, most employees are protected from unfair dismissal after 2 years. Some reasons are unfair from day one.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Unfair dismissal",
+      "source": "https://www.acas.org.uk/dismissals/unfair-dismissal",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30",
+      "in_force_to": "2026-12-31"
+    },
+    "dismissal-six-months": {
+      "kinds": [
+        "one-to-one",
+        "probation",
+        "return-to-work"
+      ],
+      "part": "rules",
+      "says": "For jobs ending from 1 January 2027, employees are protected from unfair dismissal once they've been in the job 6 months, counted from their first day to the day the job ends, notice included. Some reasons are unfair from day one.",
+      "in_force_from": "2027-01-01",
+      "where": "Great Britain",
+      "source_title": "Dismissals: law changes",
+      "source": "https://www.acas.org.uk/dismissals/law-changes",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "fit-note": {
+      "kinds": [
+        "return-to-work"
+      ],
+      "part": "rules",
+      "says": "You can only ask for a fit note after more than 7 days off in a row, counting days they don't work.",
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Notice and fit notes",
+      "source": "https://www.gov.uk/employers-sick-pay/notice-and-fit-notes",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    }
+  }
+}

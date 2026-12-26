@@ -1,0 +1,106 @@
+{
+  "about": "Rates that have ended, so an old one can be recognised in a policy. Each year has its own official page: the ones for 2019 to 2024 have the same address with the years changed.",
+  "rules": {
+    "old-sick-pay": {
+      "says": "The weekly rate of Statutory Sick Pay in each year from April 2019 to April 2026.",
+      "amounts": {
+        "94.25": "April 2019 to April 2020",
+        "95.85": "April 2020 to April 2021",
+        "96.35": "April 2021 to April 2022",
+        "99.35": "April 2022 to April 2023",
+        "109.40": "April 2023 to April 2024",
+        "116.75": "April 2024 to April 2025",
+        "118.75": "April 2025 to April 2026"
+      },
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Rates and thresholds for employers 2025 to 2026",
+      "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "old-family-pay": {
+      "says": "The weekly rate of statutory maternity, paternity, adoption and other family pay in each year from April 2019 to April 2026.",
+      "amounts": {
+        "148.68": "April 2019 to April 2020",
+        "151.20": "April 2020 to April 2021",
+        "151.97": "April 2021 to April 2022",
+        "156.66": "April 2022 to April 2023",
+        "172.48": "April 2023 to April 2024",
+        "184.03": "April 2024 to April 2025",
+        "187.18": "April 2025 to April 2026"
+      },
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "Rates and thresholds for employers 2025 to 2026",
+      "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "old-minimum-wage": {
+      "says": "The hourly minimum wage rates in each year from April 2019 to March 2026.",
+      "amounts": {
+        "8.21": "April 2019 to March 2020",
+        "7.70": "April 2019 to March 2020",
+        "6.15": "April 2019 to March 2020",
+        "4.35": "April 2019 to March 2020",
+        "3.90": "April 2019 to March 2020",
+        "8.72": "April 2020 to March 2021",
+        "8.20": "April 2020 to March 2021",
+        "6.45": "April 2020 to March 2021",
+        "4.55": "April 2020 to March 2021",
+        "4.15": "April 2020 to March 2021",
+        "8.91": "April 2021 to March 2022",
+        "8.36": "April 2021 to March 2022",
+        "6.56": "April 2021 to March 2022",
+        "4.62": "April 2021 to March 2022",
+        "4.30": "April 2021 to March 2022",
+        "9.50": "April 2022 to March 2023",
+        "9.18": "April 2022 to March 2023",
+        "6.83": "April 2022 to March 2023",
+        "4.81": "April 2022 to March 2023",
+        "10.42": "April 2023 to March 2024",
+        "10.18": "April 2023 to March 2024",
+        "7.49": "April 2023 to March 2024",
+        "5.28": "April 2023 to March 2024",
+        "11.44": "April 2024 to March 2025",
+        "8.60": "April 2024 to March 2025",
+        "6.40": "April 2024 to March 2025",
+        "12.21": "April 2025 to March 2026",
+        "10.00": "April 2025 to March 2026",
+        "7.55": "April 2025 to March 2026"
+      },
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "National Minimum Wage and National Living Wage rates",
+      "source": "https://www.gov.uk/national-minimum-wage-rates",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "old-redundancy-limits": {
+      "says": "The most a week's pay counted for in statutory redundancy pay in each year from April 2019 to April 2026, and 30 times that, the most anyone could get.",
+      "amounts": {
+        "525": "a week, April 2019 to April 2020",
+        "15750": "in all, April 2019 to April 2020",
+        "538": "a week, April 2020 to April 2021",
+        "16140": "in all, April 2020 to April 2021",
+        "544": "a week, April 2021 to April 2022",
+        "16320": "in all, April 2021 to April 2022",
+        "571": "a week, April 2022 to April 2023",
+        "17130": "in all, April 2022 to April 2023",
+        "643": "a week, April 2023 to April 2024",
+        "19290": "in all, April 2023 to April 2024",
+        "700": "a week, April 2024 to April 2025",
+        "21000": "in all, April 2024 to April 2025",
+        "719": "a week, April 2025 to April 2026",
+        "21570": "in all, April 2025 to April 2026"
+      },
+      "in_force_from": "2026-12-26",
+      "where": "Great Britain",
+      "source_title": "The Employment Rights (Increase of Limits) Order 2025",
+      "source": "https://www.legislation.gov.uk/uksi/2025/348/schedule/made",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    }
+  }
+}

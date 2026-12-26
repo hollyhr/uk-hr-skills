@@ -1,0 +1,85 @@
+{
+  "about": "National Minimum Wage and National Living Wage, before tax. The rates are the same across the UK, but the skills here only cover Great Britain. The rates change on 1 April every year.",
+  "rules": {
+    "minimum-wage": [
+      {
+        "says": "The minimum wage an hour: £12.71 aged 21 or over, £10.85 aged 18 to 20, £8.00 under 18, and £8.00 for apprentices under 19 or in their first year.",
+        "21-or-over": "12.71",
+        "18-to-20": "10.85",
+        "under-18": "8.00",
+        "apprentice": "8.00",
+        "in_force_from": "2026-04-01",
+        "in_force_to": "2027-03-31",
+        "where": "Great Britain",
+        "source_title": "National Minimum Wage and National Living Wage rates",
+        "source": "https://www.gov.uk/national-minimum-wage-rates",
+        "read_on": "2026-12-26",
+        "use_until": "2028-03-31"
+      },
+      {
+        "says": "The minimum wage an hour: £13.21 aged 21 or over, £11.27 aged 18 to 20, £8.31 under 18, and £8.31 for apprentices under 19 or in their first year.",
+        "21-or-over": "13.21",
+        "18-to-20": "11.27",
+        "under-18": "8.31",
+        "apprentice": "8.31",
+        "in_force_from": "2027-04-01",
+        "in_force_to": "2028-03-31",
+        "where": "Great Britain",
+        "source_title": "National Minimum Wage and National Living Wage rates",
+        "source": "https://www.gov.uk/national-minimum-wage-rates",
+        "read_on": "2026-12-26",
+        "use_until": "2028-03-31"
+      }
+    ],
+    "minimum-wage-pay-period": {
+      "says": "The rate that counts is the one on the first day of each pay period. So a new rate starts with the first pay period that begins on or after 1 April.",
+      "in_force_from": "2026-04-01",
+      "in_force_to": null,
+      "where": "Great Britain",
+      "source_title": "National Minimum Wage Regulations 2015, regulation 4B",
+      "source": "https://www.legislation.gov.uk/uksi/2015/621/regulation/4B",
+      "read_on": "2026-12-26",
+      "use_until": "2028-03-31"
+    },
+    "minimum-wage-first-day": {
+      "says": "A new starter's first pay period starts on their first day in the job, so the rate that day applies to them from the start.",
+      "in_force_from": "2026-04-01",
+      "in_force_to": null,
+      "where": "Great Britain",
+      "source_title": "How long a pay reference period is (National Minimum Wage manual, NMWM09020)",
+      "source": "https://www.gov.uk/hmrc-internal-manuals/national-minimum-wage-manual/nmwm09020",
+      "read_on": "2026-12-26",
+      "use_until": "2028-03-31"
+    },
+    "minimum-wage-birthday": {
+      "says": "Someone who turns 18 or 21 moves to the new rate from the first pay period that starts on or after their birthday.",
+      "in_force_from": "2026-04-01",
+      "in_force_to": null,
+      "where": "Great Britain",
+      "source_title": "When a change of rate applies (National Minimum Wage manual, NMWM03110)",
+      "source": "https://www.gov.uk/hmrc-internal-manuals/national-minimum-wage-manual/nmwm03110",
+      "read_on": "2026-12-26",
+      "use_until": "2028-03-31"
+    },
+    "minimum-wage-apprentice": {
+      "says": "The apprentice rate is only for apprentices under 19, or in the first year of their apprenticeship. After that they get the rate for their age.",
+      "in_force_from": "2026-04-01",
+      "in_force_to": null,
+      "where": "Great Britain",
+      "source_title": "National Minimum Wage and National Living Wage rates",
+      "source": "https://www.gov.uk/national-minimum-wage-rates",
+      "read_on": "2026-12-26",
+      "use_until": "2028-03-31"
+    },
+    "minimum-wage-school-age": {
+      "says": "The minimum wage starts at school leaving age. Someone still at school age isn't due it, and has their own rules and may need a permit (https://www.gov.uk/child-employment).",
+      "in_force_from": "2026-04-01",
+      "in_force_to": null,
+      "where": "Great Britain",
+      "source_title": "National Minimum Wage and National Living Wage rates",
+      "source": "https://www.gov.uk/national-minimum-wage-rates",
+      "read_on": "2026-12-26",
+      "use_until": "2028-03-31"
+    }
+  }
+}

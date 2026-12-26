@@ -1,0 +1,54 @@
+{
+  "about": "Statutory Sick Pay for England, Scotland and Wales. Each version has the days it covers, the page it came from, the day we read it and the last day to use it.",
+  "rules": {
+    "sick-pay": [
+      {
+        "says": "£118.75 a week for up to 28 weeks. Nothing for the first 3 working days, for sickness of fewer than 4 days in a row, or for anyone earning under £125 a week on average.",
+        "weekly": "118.75",
+        "percent": null,
+        "waiting_days": 3,
+        "lowest_earnings": "125",
+        "shortest_spell": 4,
+        "weeks": 28,
+        "link_days": 56,
+        "in_force_from": "2025-04-06",
+        "in_force_to": "2026-04-05",
+        "where": "Great Britain",
+        "source_title": "Statutory Sick Pay manual guide, 2025 to 2026, as kept by The National Archives",
+        "source": "https://webarchive.nationalarchives.gov.uk/ukgwa/20251201162653/https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+        "read_on": "2026-12-26",
+        "use_until": "2028-04-30"
+      },
+      {
+        "says": "£123.25 a week, or 80% of average weekly earnings if that's lower, from the first full working day of sickness, for up to 28 weeks.",
+        "weekly": "123.25",
+        "percent": "80",
+        "waiting_days": 0,
+        "lowest_earnings": null,
+        "shortest_spell": 1,
+        "weeks": 28,
+        "link_days": 56,
+        "rules_changed": "https://www.gov.uk/guidance/sickness-absences-that-start-before-and-end-on-or-after-6-april-2026",
+        "in_force_from": "2026-04-06",
+        "in_force_to": "2027-04-05",
+        "where": "Great Britain",
+        "source_title": "Work out your employee's Statutory Sick Pay manually",
+        "source": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+        "read_on": "2026-12-26",
+        "use_until": "2028-04-30"
+      }
+    ],
+    "ssp1": [
+      {
+        "says": "If Statutory Sick Pay is expected to run out before someone is better, send them form SSP1 on or before the start of the 23rd week. If it ends unexpectedly while they're still off sick, send it within 7 days of it ending.",
+        "form_after_weeks": 22,
+        "in_force_from": "2026-04-06",
+        "where": "Great Britain",
+        "source_title": "Statutory Sick Pay: eligibility and form SSP1",
+        "source": "https://www.gov.uk/employers-sick-pay/eligibility-and-form-ssp1",
+        "read_on": "2026-12-26",
+        "use_until": "2028-04-30"
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "uk-hr-skills",
+  "title": "UK HR skills",
+  "description": "UK HR Claude skills, for ChatGPT, Codex, Cursor and Gemini too. UK holiday entitlement, UK sick pay, first employee and policy checks, with tested scripts for the sums, and GOV.UK and Acas sources.",
+  "topics": [
+    "uk-hr",
+    "claude-skills",
+    "agent-skills",
+    "uk-holiday-entitlement",
+    "uk-sick-pay",
+    "uk-employment-law",
+    "hr",
+    "annual-leave",
+    "holiday-calculator",
+    "small-business",
+    "statutory-sick-pay"
+  ],
+  "version": "0.1.0",
+  "licence": "MIT",
+  "maker": "HollyHR",
+  "maker_line": "Made by [HollyHR](https://www.hollyhr.com), which makes HR software for small UK teams. You don't need an account to use these.",
+  "brand_line": "The HollyHR name and logo aren't covered by either licence.",
+  "order": [
+    "uk-holiday-entitlement",
+    "uk-starter-leaver-holiday",
+    "uk-bank-holidays-part-time",
+    "uk-first-employee-checklist",
+    "uk-sick-pay-check",
+    "uk-hr-policy-check",
+    "uk-one-to-one-prep",
+    "hollyhr-decisions-today",
+    "hollyhr-month-end-payroll"
+  ],
+  "installs": [
+    [
+      "Claude Code",
+      "`/plugin marketplace add {{repository}}`, then `/plugin install {{name}}@{{name}}`. Or unzip a skill into `~/.claude/skills/`.",
+      "Yes, from a copy on our own computer"
+    ],
+    [
+      "Codex",
+      "Unzip a skill into `~/.agents/skills/`, or `.agents/skills/` in a project. Restart Codex if it doesn't show.",
+      "Yes, in a project"
+    ],
+    [
+      "Gemini (Antigravity command line)",
+      "Unzip a skill into `~/.agents/skills/`, or `.agents/skills/` in a project.",
+      "Yes, in a project"
+    ],
+    [
+      "Claude, web and desktop",
+      "Turn on code execution in Settings, Capabilities. Then Customize, Skills (or Plugins), Add, Upload skill (or Upload plugin), and choose the zip. [Claude's help page](https://claude.com/docs/skills/how-to) says it takes one (read 26 December 2026).",
+      "Not tried"
+    ],
+    [
+      "ChatGPT",
+      "Start with the plain copy. [ChatGPT's help page](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) says Business, Enterprise, Healthcare and Edu plans can have skills: Skills, Add, Upload from your computer. It doesn't say that a zip works, or that it runs a skill's script (read 26 December 2026).",
+      "Not tried"
+    ],
+    [
+      "Gemini, web",
+      "Skills, Create, Upload, and choose the zip. [Gemini's help page](https://support.google.com/gemini/answer/17094296?hl=en) says it takes a zip or a folder (read 26 December 2026). If the zip doesn't work, unzip it and choose the folder.",
+      "Not tried"
+    ],
+    [
+      "Cursor",
+      "Unzip a skill into `~/.cursor/skills/`, or `.cursor/skills/` in a project.",
+      "Not tried"
+    ]
+  ],
+  "repository": "hollyhr/uk-hr-skills",
+  "cards": {
+    "uk-holiday-entitlement": "How much holiday someone should get: part-time, compressed hours, shifts, zero hours, term time and part years.",
+    "uk-starter-leaver-holiday": "What a starter or leaver has earned, taken and has left on a date.",
+    "uk-bank-holidays-part-time": "How many bank holidays fall on a part-timer's days, their fair share, and what's left to book.",
+    "uk-first-employee-checklist": "A dated list of what to do for your first employee, with the official page for each task.",
+    "uk-sick-pay-check": "Statutory Sick Pay on the rules in force on the days someone was off.",
+    "uk-hr-policy-check": "Finds what's out of date, missing or contradictory in a staff policy. Never says it's lawful.",
+    "uk-one-to-one-prep": "Gets a manager ready for a one-to-one, probation review or return to work meeting. No scores.",
+    "hollyhr-decisions-today": "Needs HollyHR. Shows what's waiting for you, and saves a yes or no on time off one at a time. Asks first.",
+    "hollyhr-month-end-payroll": "Needs HollyHR. Shows what payroll is missing before month end. Reads only."
+  }
+}

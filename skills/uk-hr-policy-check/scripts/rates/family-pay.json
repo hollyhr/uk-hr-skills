@@ -1,0 +1,29 @@
+{
+  "about": "The weekly rate of statutory family pay. It changes every April.",
+  "rules": {
+    "maternity-pay": {
+      "says": "£194.32 a week, or 90% of average weekly earnings if that's lower. That's for maternity pay after the first 6 weeks, which are paid at 90% of average weekly earnings with no cap. Maternity pay changes on a Sunday, a day or more before the other rates.",
+      "weekly": "194.32",
+      "percent": "90",
+      "in_force_from": "2026-04-05",
+      "in_force_to": "2027-04-03",
+      "where": "Great Britain",
+      "source_title": "Rates and thresholds for employers 2026 to 2027",
+      "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    },
+    "family-pay": {
+      "says": "£194.32 a week, or 90% of average weekly earnings if that's lower. That's for adoption pay after the first 6 weeks, which are paid at 90% of average weekly earnings with no cap, and for paternity, shared parental, parental bereavement and neonatal care pay.",
+      "weekly": "194.32",
+      "percent": "90",
+      "in_force_from": "2026-04-06",
+      "in_force_to": "2027-04-05",
+      "where": "Great Britain",
+      "source_title": "Rates and thresholds for employers 2026 to 2027",
+      "source": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "read_on": "2026-12-26",
+      "use_until": "2028-04-30"
+    }
+  }
+}
